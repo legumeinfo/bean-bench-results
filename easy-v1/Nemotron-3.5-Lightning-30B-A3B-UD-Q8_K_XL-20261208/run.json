@@ -1,0 +1,179 @@
+{
+  "sessions": [
+    {
+      "started": "2026-12-08T02:07:05+00:00",
+      "backend_identity": {
+        "backend": "llama.cpp",
+        "server": "llama.cpp",
+        "model_id": "default",
+        "context_length": 262144,
+        "model_file": "Nemotron-3.5-Lightning-30B-A3B-UD-Q8_K_XL.gguf",
+        "build": "b12675-add07b393",
+        "model_ids": [
+          "Nemotron-3.5-Lightning-30B-A3B-UD-Q8_K_XL.gguf"
+        ],
+        "slots": 4,
+        "n_ctx": 262144,
+        "kv_reset": "every slot erased before each attempt; prompt cache tested: nothing survives an erase"
+      },
+      "msb": "msb 0.7.11",
+      "pi": {
+        "@earendil-works/pi-coding-agent": "1.4.0"
+      },
+      "finished": "2026-12-08T08:15:08+00:00"
+    }
+  ],
+  "experiment": {
+    "name": "easy-v1",
+    "system_prompt": "You are a plant scientist and bioinformatics analyst. Perform tasks and answer questions using your own knowledge and the tools available to you. If no tools are available, answer directly from your own knowledge; never simulate, imagine, or write out tool invocations \u2014 just give your best direct answer.",
+    "conditions": {
+      "no-mcp": false,
+      "with-mcp": true
+    },
+    "replicates": 10,
+    "order": "interleaved",
+    "seed": 1,
+    "mcp_servers": {
+      "legumista": {
+        "type": "http",
+        "url": "https://mcp.legumeinfo.org",
+        "exposure": "direct",
+        "description": "Legume Information System: genes, QTLs, and traits for legume species"
+      }
+    },
+    "mcp_tools": [
+      "mcp__legumista__lis_*",
+      "mcp__legumista__mine_*",
+      "mcp__legumista__extract_features",
+      "mcp__legumista__fasta_fetch",
+      "mcp__legumista__tabix_query",
+      "mcp__legumista__paper_search",
+      "mcp__legumista__openalex_by_doi",
+      "mcp__legumista__read_paper",
+      "mcp__legumista__europepmc_search"
+    ],
+    "tool_budget": 60,
+    "bounce_max": 2,
+    "timeout_s": 1350,
+    "stall_timeout_s": 240,
+    "stream_stall_s": 300,
+    "retries": 3,
+    "pause_s": 2,
+    "image": "node:24-alpine",
+    "memory": "1G",
+    "cpus": 1,
+    "pi_volume": "pi-payload",
+    "source": "experiments/easy-v1.toml"
+  },
+  "questions": [
+    {
+      "id": "E-1",
+      "prompt": "The soybean locus Dt1 controls stem growth habit: plants with dominant Dt1 are indeterminate, dt1 plants are determinate. Dt1 is a homolog of which Arabidopsis gene, and what is the soybean gene's Wm82.gnm4.ann1 ID?\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <Arabidopsis gene>; <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "E-2",
+      "prompt": "Resistance to soybean cyst nematode at the Rhg4 locus is conferred by a gene encoding which enzyme? Give the enzyme and the gene's Wm82.gnm4.ann1 ID.\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <enzyme>; <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "E-3",
+      "prompt": "The soybean maturity locus E9 corresponds to which FLOWERING LOCUS T homolog? Give its gene symbol and its Wm82.gnm4.ann1 ID.\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <gene symbol>; <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "E-4",
+      "prompt": "Soybean supernodulating mutants such as nts1 have lost autoregulation of nodulation. The gene responsible encodes a leucine-rich-repeat receptor kinase. Give the symbol under which it was cloned in soybean and its Wm82.gnm4.ann1 ID.\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <gene symbol>; <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "E-5",
+      "prompt": "High-oleic soybean oil comes from loss-of-function mutations in two paralogous genes for the delta-12 fatty acid desaturase that converts oleic to linoleic acid. Give the symbol of the paralog on chromosome 10 and its Wm82.gnm4.ann1 ID.\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <gene symbol>; <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "E-6",
+      "prompt": "The major salt-tolerance locus on soybean chromosome 3 (Ncl) was cloned as a cation/H+ exchanger gene. Give the gene's symbol and its Wm82.gnm4.ann1 ID.\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <gene symbol>; <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "E-7",
+      "prompt": "Mendel's pea seed-colour gene I (yellow versus green cotyledons) was cloned in 2007. Which gene is it, and what is its ID in the Pisum sativum Cameor.gnm1.ann1 annotation?\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <gene>; <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "E-8",
+      "prompt": "Medicago truncatula DMI3 (does not make infections 3) is required for both nodulation and arbuscular mycorrhiza. What kind of protein kinase does it encode, and what is its ID in the A17_HM341.gnm4.ann2 annotation (Mt4.0v2)?\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <kinase type>; <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "E-9",
+      "prompt": "Which Medicago truncatula gene encodes the LysM receptor-like kinase required for Nod factor perception (the counterpart of Lotus japonicus NFR5)? Give its gene symbol and its ID in the A17_HM341.gnm4.ann2 annotation (Mt4.0v2).\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <gene symbol>; <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "E-10",
+      "prompt": "What is the Phaseolus vulgaris G19833.gnm2.ann1 gene ID of the common bean SYMRK (symbiosis receptor-like kinase) gene?\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    }
+  ],
+  "model": {
+    "label": "Nemotron-3.5-Lightning-30B-A3B-UD-Q8_K_XL",
+    "backend": "llama.cpp",
+    "model_id": "default",
+    "api_key_env": "",
+    "thinking": "medium",
+    "context_window": 262144,
+    "max_tokens": 32000,
+    "reasoning": true,
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0
+    },
+    "routing": {},
+    "compat": {
+      "supportsDeveloperRole": false,
+      "supportsStore": false,
+      "supportsReasoningEffort": false,
+      "maxTokensField": "max_tokens",
+      "thinkingFormat": "chat-template",
+      "chatTemplateKwargs": {
+        "enable_thinking": {
+          "$var": "thinking.enabled"
+        }
+      }
+    },
+    "source": "models/local-nemotron-3.5-lightning-30b-a3b.toml"
+  },
+  "pi_model_entry": {
+    "id": "default",
+    "name": "Nemotron-3.5-Lightning-30B-A3B-UD-Q8_K_XL",
+    "type": "chat",
+    "reasoning": true,
+    "input": [
+      "text"
+    ],
+    "contextWindow": 262144,
+    "maxTokens": 32000,
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "samplingParams": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0
+    },
+    "compat": {
+      "supportsDeveloperRole": false,
+      "supportsStore": false,
+      "supportsReasoningEffort": false,
+      "maxTokensField": "max_tokens",
+      "thinkingFormat": "chat-template",
+      "chatTemplateKwargs": {
+        "enable_thinking": {
+          "$var": "thinking.enabled"
+        }
+      }
+    }
+  }
+}
