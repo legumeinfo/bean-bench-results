@@ -1,0 +1,869 @@
+{
+  "sessions": [
+    {
+      "started": "2026-12-08T18:47:33+00:00",
+      "backend_identity": {
+        "backend": "openrouter",
+        "model_id": "deepseek/deepseek-v4.1-flash-1017",
+        "routing": {
+          "data_collection": "deny",
+          "require_parameters": true,
+          "order": [
+            "deepinfra"
+          ],
+          "quantizations": [
+            "fp8"
+          ],
+          "allow_fallbacks": false
+        },
+        "endpoints": [
+          {
+            "provider_name": "Sail Research",
+            "tag": "sail-research/fp4/us",
+            "quantization": "fp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Sail Research",
+            "tag": "sail-research/fp4",
+            "quantization": "fp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Wafer",
+            "tag": "wafer/us",
+            "quantization": "mxfp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Particle AI",
+            "tag": "particle-ai/us/flex",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Ambient",
+            "tag": "ambient/fp4",
+            "quantization": "fp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Cohere",
+            "tag": "cohere/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Particle AI",
+            "tag": "particle-ai/us",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Tenstorrent",
+            "tag": "tenstorrent/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Morph",
+            "tag": "morph/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Pearl Research",
+            "tag": "pearl-research/fp4",
+            "quantization": "fp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Wafer",
+            "tag": "wafer/mxfp4",
+            "quantization": "mxfp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Pareto Inference",
+            "tag": "pareto-inference/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Cloudflare",
+            "tag": "cloudflare",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "DeepInfra",
+            "tag": "deepinfra/fp8/flex",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Relace",
+            "tag": "relace/fp4",
+            "quantization": "fp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "InferenceNet",
+            "tag": "inference-net/us",
+            "quantization": "fp8",
+            "context_length": 1040000
+          },
+          {
+            "provider_name": "InferenceNet",
+            "tag": "inference-net/fp8",
+            "quantization": "fp8",
+            "context_length": 1040000
+          },
+          {
+            "provider_name": "Alibaba",
+            "tag": "alibaba",
+            "quantization": "unknown",
+            "context_length": 1000000
+          },
+          {
+            "provider_name": "StreamLake",
+            "tag": "streamlake/fp8",
+            "quantization": "fp8",
+            "context_length": 1024000
+          },
+          {
+            "provider_name": "DeepInfra",
+            "tag": "deepinfra/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "ModelRun",
+            "tag": "modelrun/fp4",
+            "quantization": "fp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Reka",
+            "tag": "reka",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "River",
+            "tag": "river",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Baidu",
+            "tag": "baidu/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Fireworks",
+            "tag": "fireworks/flex",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Fireworks",
+            "tag": "fireworks/spot",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "SiliconFlow",
+            "tag": "siliconflow/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "DeepSeek",
+            "tag": "deepseek",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Makora",
+            "tag": "makora/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Doubleword",
+            "tag": "doubleword/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Venice",
+            "tag": "venice/fp8",
+            "quantization": "fp8",
+            "context_length": 1000000
+          },
+          {
+            "provider_name": "PrimeIntellect",
+            "tag": "primeintellect",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "DigitalOcean",
+            "tag": "digitalocean",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Inceptron",
+            "tag": "inceptron/fp4",
+            "quantization": "fp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Ionstream",
+            "tag": "ionstream",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Crusoe",
+            "tag": "crusoe/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Featherless",
+            "tag": "featherless/fp8",
+            "quantization": "fp8",
+            "context_length": 262144
+          },
+          {
+            "provider_name": "PrimaLabs",
+            "tag": "primalabs",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Modal",
+            "tag": "modal",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Google",
+            "tag": "google-vertex/global",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Nebius",
+            "tag": "nebius/fp4",
+            "quantization": "fp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "CoreWeave",
+            "tag": "coreweave/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Near AI",
+            "tag": "near-ai",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Mistral",
+            "tag": "mistral/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Together",
+            "tag": "together",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Fireworks",
+            "tag": "fireworks",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "BaseTen",
+            "tag": "baseten",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Parasail",
+            "tag": "parasail/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Together",
+            "tag": "together/us",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Fireworks",
+            "tag": "fireworks/us",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Particle AI",
+            "tag": "particle-ai/us/fast",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Modal",
+            "tag": "modal/fast",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Crusoe",
+            "tag": "crusoe/fp8/fast",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Together",
+            "tag": "together/fast",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Morph",
+            "tag": "morph/fast",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "BaseTen",
+            "tag": "baseten/fast",
+            "quantization": "unknown",
+            "context_length": 1048576
+          }
+        ]
+      },
+      "msb": "msb 0.7.11",
+      "pi": {
+        "@earendil-works/pi-coding-agent": "1.4.0"
+      },
+      "finished": "2026-12-08T21:01:05+00:00"
+    },
+    {
+      "started": "2026-12-09T01:14:21+00:00",
+      "backend_identity": {
+        "backend": "openrouter",
+        "model_id": "deepseek/deepseek-v4.1-flash-1017",
+        "routing": {
+          "data_collection": "deny",
+          "require_parameters": true,
+          "order": [
+            "deepinfra"
+          ],
+          "quantizations": [
+            "fp8"
+          ],
+          "allow_fallbacks": false
+        },
+        "endpoints": [
+          {
+            "provider_name": "Sail Research",
+            "tag": "sail-research/fp4/us",
+            "quantization": "fp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Sail Research",
+            "tag": "sail-research/fp4",
+            "quantization": "fp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Wafer",
+            "tag": "wafer/us",
+            "quantization": "mxfp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Particle AI",
+            "tag": "particle-ai/us/flex",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Ambient",
+            "tag": "ambient/fp4",
+            "quantization": "fp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Cohere",
+            "tag": "cohere/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Particle AI",
+            "tag": "particle-ai/us",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Tenstorrent",
+            "tag": "tenstorrent/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Morph",
+            "tag": "morph/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Pearl Research",
+            "tag": "pearl-research/fp4",
+            "quantization": "fp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Wafer",
+            "tag": "wafer/mxfp4",
+            "quantization": "mxfp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Fireworks",
+            "tag": "fireworks/spot",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Cloudflare",
+            "tag": "cloudflare",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "DeepInfra",
+            "tag": "deepinfra/fp8/flex",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Relace",
+            "tag": "relace/fp4",
+            "quantization": "fp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "InferenceNet",
+            "tag": "inference-net/us",
+            "quantization": "fp8",
+            "context_length": 1040000
+          },
+          {
+            "provider_name": "InferenceNet",
+            "tag": "inference-net/fp8",
+            "quantization": "fp8",
+            "context_length": 1040000
+          },
+          {
+            "provider_name": "StreamLake",
+            "tag": "streamlake/fp8",
+            "quantization": "fp8",
+            "context_length": 1024000
+          },
+          {
+            "provider_name": "DeepInfra",
+            "tag": "deepinfra/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "ModelRun",
+            "tag": "modelrun/fp4",
+            "quantization": "fp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Reka",
+            "tag": "reka",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "River",
+            "tag": "river",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Fireworks",
+            "tag": "fireworks/flex",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Pareto Inference",
+            "tag": "pareto-inference/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Doubleword",
+            "tag": "doubleword/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "SiliconFlow",
+            "tag": "siliconflow/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Makora",
+            "tag": "makora/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Alibaba",
+            "tag": "alibaba",
+            "quantization": "unknown",
+            "context_length": 1000000
+          },
+          {
+            "provider_name": "Venice",
+            "tag": "venice/fp8",
+            "quantization": "fp8",
+            "context_length": 1000000
+          },
+          {
+            "provider_name": "PrimeIntellect",
+            "tag": "primeintellect",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "DigitalOcean",
+            "tag": "digitalocean",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Inceptron",
+            "tag": "inceptron/fp4",
+            "quantization": "fp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Ionstream",
+            "tag": "ionstream",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Crusoe",
+            "tag": "crusoe/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Featherless",
+            "tag": "featherless/fp8",
+            "quantization": "fp8",
+            "context_length": 262144
+          },
+          {
+            "provider_name": "PrimaLabs",
+            "tag": "primalabs",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Modal",
+            "tag": "modal",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Baidu",
+            "tag": "baidu/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Google",
+            "tag": "google-vertex/global",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Nebius",
+            "tag": "nebius/fp4",
+            "quantization": "fp4",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "CoreWeave",
+            "tag": "coreweave/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Near AI",
+            "tag": "near-ai",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Mistral",
+            "tag": "mistral/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Together",
+            "tag": "together",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Fireworks",
+            "tag": "fireworks",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "BaseTen",
+            "tag": "baseten",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Parasail",
+            "tag": "parasail/fp8",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "DeepSeek",
+            "tag": "deepseek",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Together",
+            "tag": "together/us",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Fireworks",
+            "tag": "fireworks/us",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Particle AI",
+            "tag": "particle-ai/us/fast",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Modal",
+            "tag": "modal/fast",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Crusoe",
+            "tag": "crusoe/fp8/fast",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Together",
+            "tag": "together/fast",
+            "quantization": "unknown",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "Morph",
+            "tag": "morph/fast",
+            "quantization": "fp8",
+            "context_length": 1048576
+          },
+          {
+            "provider_name": "BaseTen",
+            "tag": "baseten/fast",
+            "quantization": "unknown",
+            "context_length": 1048576
+          }
+        ]
+      },
+      "msb": "msb 0.7.11",
+      "pi": {
+        "@earendil-works/pi-coding-agent": "1.4.0"
+      },
+      "finished": "2026-12-09T01:28:57+00:00"
+    }
+  ],
+  "experiment": {
+    "name": "easy-v1",
+    "system_prompt": "You are a plant scientist and bioinformatics analyst. Perform tasks and answer questions using your own knowledge and the tools available to you. If no tools are available, answer directly from your own knowledge; never simulate, imagine, or write out tool invocations \u2014 just give your best direct answer.",
+    "conditions": {
+      "no-mcp": false,
+      "with-mcp": true
+    },
+    "replicates": 10,
+    "order": "interleaved",
+    "seed": 1,
+    "mcp_servers": {
+      "legumista": {
+        "type": "http",
+        "url": "https://mcp.legumeinfo.org",
+        "exposure": "direct",
+        "description": "Legume Information System: genes, QTLs, and traits for legume species"
+      }
+    },
+    "mcp_tools": [
+      "mcp__legumista__lis_*",
+      "mcp__legumista__mine_*",
+      "mcp__legumista__extract_features",
+      "mcp__legumista__fasta_fetch",
+      "mcp__legumista__tabix_query",
+      "mcp__legumista__paper_search",
+      "mcp__legumista__openalex_by_doi",
+      "mcp__legumista__read_paper",
+      "mcp__legumista__europepmc_search"
+    ],
+    "tool_budget": 60,
+    "bounce_max": 2,
+    "timeout_s": 1350,
+    "stall_timeout_s": 240,
+    "stream_stall_s": 300,
+    "retries": 3,
+    "pause_s": 2,
+    "image": "node:24-alpine",
+    "memory": "1G",
+    "cpus": 1,
+    "pi_volume": "pi-payload",
+    "source": "experiments/easy-v1.toml"
+  },
+  "questions": [
+    {
+      "id": "E-1",
+      "prompt": "The soybean locus Dt1 controls stem growth habit: plants with dominant Dt1 are indeterminate, dt1 plants are determinate. Dt1 is a homolog of which Arabidopsis gene, and what is the soybean gene's Wm82.gnm4.ann1 ID?\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <Arabidopsis gene>; <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "E-2",
+      "prompt": "Resistance to soybean cyst nematode at the Rhg4 locus is conferred by a gene encoding which enzyme? Give the enzyme and the gene's Wm82.gnm4.ann1 ID.\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <enzyme>; <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "E-3",
+      "prompt": "The soybean maturity locus E9 corresponds to which FLOWERING LOCUS T homolog? Give its gene symbol and its Wm82.gnm4.ann1 ID.\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <gene symbol>; <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "E-4",
+      "prompt": "Soybean supernodulating mutants such as nts1 have lost autoregulation of nodulation. The gene responsible encodes a leucine-rich-repeat receptor kinase. Give the symbol under which it was cloned in soybean and its Wm82.gnm4.ann1 ID.\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <gene symbol>; <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "E-5",
+      "prompt": "High-oleic soybean oil comes from loss-of-function mutations in two paralogous genes for the delta-12 fatty acid desaturase that converts oleic to linoleic acid. Give the symbol of the paralog on chromosome 10 and its Wm82.gnm4.ann1 ID.\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <gene symbol>; <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "E-6",
+      "prompt": "The major salt-tolerance locus on soybean chromosome 3 (Ncl) was cloned as a cation/H+ exchanger gene. Give the gene's symbol and its Wm82.gnm4.ann1 ID.\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <gene symbol>; <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "E-7",
+      "prompt": "Mendel's pea seed-colour gene I (yellow versus green cotyledons) was cloned in 2007. Which gene is it, and what is its ID in the Pisum sativum Cameor.gnm1.ann1 annotation?\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <gene>; <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "E-8",
+      "prompt": "Medicago truncatula DMI3 (does not make infections 3) is required for both nodulation and arbuscular mycorrhiza. What kind of protein kinase does it encode, and what is its ID in the A17_HM341.gnm4.ann2 annotation (Mt4.0v2)?\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <kinase type>; <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "E-9",
+      "prompt": "Which Medicago truncatula gene encodes the LysM receptor-like kinase required for Nod factor perception (the counterpart of Lotus japonicus NFR5)? Give its gene symbol and its ID in the A17_HM341.gnm4.ann2 annotation (Mt4.0v2).\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <gene symbol>; <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "E-10",
+      "prompt": "What is the Phaseolus vulgaris G19833.gnm2.ann1 gene ID of the common bean SYMRK (symbiosis receptor-like kinase) gene?\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    }
+  ],
+  "model": {
+    "label": "DeepSeek-V4.1-Flash-1017-fp8-DeepInfra",
+    "backend": "openrouter",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017",
+    "api_key_env": "OPENROUTER_API_KEY",
+    "thinking": "high",
+    "context_window": 1048576,
+    "max_tokens": 32000,
+    "reasoning": true,
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 1.0
+    },
+    "routing": {
+      "order": [
+        "deepinfra"
+      ],
+      "quantizations": [
+        "fp8"
+      ],
+      "allow_fallbacks": false
+    },
+    "compat": {},
+    "source": "models/or-deepseek-v4.1-flash-1017-fp8.toml"
+  },
+  "pi_model_entry": {
+    "id": "deepseek/deepseek-v4.1-flash-1017",
+    "name": "DeepSeek-V4.1-Flash-1017-fp8-DeepInfra",
+    "type": "chat",
+    "reasoning": true,
+    "input": [
+      "text"
+    ],
+    "contextWindow": 1048576,
+    "maxTokens": 32000,
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "samplingParams": {
+      "temperature": 1.0,
+      "top_p": 1.0
+    },
+    "compat": {
+      "openRouterRouting": {
+        "data_collection": "deny",
+        "require_parameters": true,
+        "order": [
+          "deepinfra"
+        ],
+        "quantizations": [
+          "fp8"
+        ],
+        "allow_fallbacks": false
+      }
+    }
+  }
+}
