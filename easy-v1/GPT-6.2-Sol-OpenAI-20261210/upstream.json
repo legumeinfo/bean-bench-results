@@ -1,0 +1,1522 @@
+{
+ "gen-1796933601-j04UOgBJMRqy0l6FPY8t": {
+  "cost_usd": 0.013031,
+  "provider": "OpenAI"
+ },
+ "gen-1796933608-4WoDdpMD4Wp2aP6GJe6i": {
+  "cost_usd": 0.0062152,
+  "provider": "OpenAI"
+ },
+ "gen-1796933634-TLUQQX6iFoztkSKjQCMc": {
+  "cost_usd": 0.001802,
+  "provider": "OpenAI"
+ },
+ "gen-1796933651-N5N4DGId617TvzOT0KM1": {
+  "cost_usd": 0.013026,
+  "provider": "OpenAI"
+ },
+ "gen-1796933665-2pAWGbiHgYsXT8HVSE1Q": {
+  "cost_usd": 0.0060784,
+  "provider": "OpenAI"
+ },
+ "gen-1796933668-g8Nq3IjcKDzRcQe1GOff": {
+  "cost_usd": 0.0036938,
+  "provider": "OpenAI"
+ },
+ "gen-1796933693-3aP9jn4MXegVH50hlpxW": {
+  "cost_usd": 0.001546,
+  "provider": "OpenAI"
+ },
+ "gen-1796933709-i1BsoH9yBuRuN0kN10PQ": {
+  "cost_usd": 0.002182,
+  "provider": "OpenAI"
+ },
+ "gen-1796933736-U2YW0ssks2uDnQMKRU3W": {
+  "cost_usd": 0.0132285,
+  "provider": "OpenAI"
+ },
+ "gen-1796933770-wqdpk0fXNwxfqRtXwLWR": {
+  "cost_usd": 0.0104477,
+  "provider": "OpenAI"
+ },
+ "gen-1796933797-Rt7yvx0475CG8dXEFxYj": {
+  "cost_usd": 0.0130135,
+  "provider": "OpenAI"
+ },
+ "gen-1796933820-cOhyjUkxiGjes9RkcVdi": {
+  "cost_usd": 0.0072549,
+  "provider": "OpenAI"
+ },
+ "gen-1796933822-bqbb3CKPZ9XWuA59WfCK": {
+  "cost_usd": 0.0026057,
+  "provider": "OpenAI"
+ },
+ "gen-1796933868-80BH8CnUjhnz9lZ5V4xx": {
+  "cost_usd": 0.003446,
+  "provider": "OpenAI"
+ },
+ "gen-1796933901-4yPkLOJ8ZuzkNgOs6wgW": {
+  "cost_usd": 0.00178,
+  "provider": "OpenAI"
+ },
+ "gen-1796933927-7naQ3TvJbKdPlhmPJpp3": {
+  "cost_usd": 0.012541,
+  "provider": "OpenAI"
+ },
+ "gen-1796933932-DXSrEstQ8s3GG43nRbfL": {
+  "cost_usd": 0.0053281,
+  "provider": "OpenAI"
+ },
+ "gen-1796933951-PLYAsYSF7pjRQoUdkhfs": {
+  "cost_usd": 0.003564,
+  "provider": "OpenAI"
+ },
+ "gen-1796933984-CuucJDLsU1F1v7R880Rf": {
+  "cost_usd": 0.012886,
+  "provider": "OpenAI"
+ },
+ "gen-1796933991-8AzQTdyG3QSZRZ08i4Hg": {
+  "cost_usd": 0.0039988,
+  "provider": "OpenAI"
+ },
+ "gen-1796934007-wDVDfpnPjMUnzoGRv4Do": {
+  "cost_usd": 0.0059213,
+  "provider": "OpenAI"
+ },
+ "gen-1796934012-fQhNCOOfdg3s7SHJ3zIv": {
+  "cost_usd": 0.0193964,
+  "provider": "OpenAI"
+ },
+ "gen-1796934022-ALWp4bIxAQPTrLJmrQ37": {
+  "cost_usd": 0.007838,
+  "provider": "OpenAI"
+ },
+ "gen-1796934053-0VYuC6zCmBZW8q9JDvsx": {
+  "cost_usd": 0.0118431,
+  "provider": "OpenAI"
+ },
+ "gen-1796934080-GRadflZsFDAt0rPGROMH": {
+  "cost_usd": 0.004446,
+  "provider": "OpenAI"
+ },
+ "gen-1796934104-BHJs9sCUg8MzVxDuvFZo": {
+  "cost_usd": 0.013731,
+  "provider": "OpenAI"
+ },
+ "gen-1796934124-g7EIzkWq4PwPL4BSNwFu": {
+  "cost_usd": 0.0065019,
+  "provider": "OpenAI"
+ },
+ "gen-1796934126-HqosV6oWgFhCOTu8KZMV": {
+  "cost_usd": 0.0032272,
+  "provider": "OpenAI"
+ },
+ "gen-1796934141-kP2Vobdb0QzXhlkuqwlt": {
+  "cost_usd": 0.002162,
+  "provider": "OpenAI"
+ },
+ "gen-1796934159-eAKwDjzyKjMjLogkemfb": {
+  "cost_usd": 0.013036,
+  "provider": "OpenAI"
+ },
+ "gen-1796934162-VQnqQn3YwU1tWnDWlKna": {
+  "cost_usd": 0.0031137,
+  "provider": "OpenAI"
+ },
+ "gen-1796934163-ukkST5AxE6Pv5DbAItvf": {
+  "cost_usd": 0.0027434,
+  "provider": "OpenAI"
+ },
+ "gen-1796934218-ub57QTyKxdIwWsTf8A82": {
+  "cost_usd": 0.013566,
+  "provider": "OpenAI"
+ },
+ "gen-1796934233-Y5mLIHpgj0KV8QfgVSO5": {
+  "cost_usd": 0.0050754,
+  "provider": "OpenAI"
+ },
+ "gen-1796934250-Al8u03kAK31iGQ3V55t3": {
+  "cost_usd": 0.0031922,
+  "provider": "OpenAI"
+ },
+ "gen-1796934266-mAPii6fPJ73fw2Vcj5kc": {
+  "cost_usd": 0.001946,
+  "provider": "OpenAI"
+ },
+ "gen-1796934293-Xss9KRK6uHQeXdmLdGcc": {
+  "cost_usd": 0.0129535,
+  "provider": "OpenAI"
+ },
+ "gen-1796934320-wh5zxdC0VDoTJM6aDJK8": {
+  "cost_usd": 0.005325,
+  "provider": "OpenAI"
+ },
+ "gen-1796934334-53eP0rI2lIm0xcb4c7u2": {
+  "cost_usd": 0.005248,
+  "provider": "OpenAI"
+ },
+ "gen-1796934358-6FrMZKGUmEupYK2D9Nrt": {
+  "cost_usd": 0.001852,
+  "provider": "OpenAI"
+ },
+ "gen-1796934406-yjDfnAQOBAwYJIn8s1Do": {
+  "cost_usd": 0.013061,
+  "provider": "OpenAI"
+ },
+ "gen-1796934414-B5gcihRI0ArKdGimlcM0": {
+  "cost_usd": 0.0066202,
+  "provider": "OpenAI"
+ },
+ "gen-1796934440-SzKHIinor5iNWvBl7aFF": {
+  "cost_usd": 0.013046,
+  "provider": "OpenAI"
+ },
+ "gen-1796934453-inrbFjlPAllZUY6ToVZL": {
+  "cost_usd": 0.0058684,
+  "provider": "OpenAI"
+ },
+ "gen-1796934482-FfVUmtkuxAsQlGWwGpGz": {
+  "cost_usd": 0.0026915,
+  "provider": "OpenAI"
+ },
+ "gen-1796934496-eNrtq2pHu5I135rLwWql": {
+  "cost_usd": 0.001586,
+  "provider": "OpenAI"
+ },
+ "gen-1796934512-l2V8GQN2vqbR7wWcdBPq": {
+  "cost_usd": 0.001902,
+  "provider": "OpenAI"
+ },
+ "gen-1796934530-2Ktxpvs2No5F8hSlTkyh": {
+  "cost_usd": 0.0132485,
+  "provider": "OpenAI"
+ },
+ "gen-1796934542-aEYvn7EqjJZJ1MSGjfxG": {
+  "cost_usd": 0.0122652,
+  "provider": "OpenAI"
+ },
+ "gen-1796934559-NB7bJnKoM60IXfctktSp": {
+  "cost_usd": 0.004246,
+  "provider": "OpenAI"
+ },
+ "gen-1796934582-VjxirMpC4V5XaFkSoqhC": {
+  "cost_usd": 0.0130235,
+  "provider": "OpenAI"
+ },
+ "gen-1796934597-41eIVMz9wFbdhjzyi5sE": {
+  "cost_usd": 0.0076974,
+  "provider": "OpenAI"
+ },
+ "gen-1796934612-WubOeZhkT2RYv2uexQRV": {
+  "cost_usd": 0.012511,
+  "provider": "OpenAI"
+ },
+ "gen-1796934615-MkznmoOiai7FOPBJmw9Q": {
+  "cost_usd": 0.0053806,
+  "provider": "OpenAI"
+ },
+ "gen-1796934632-qc3nVQRI7LzNpo1jFWvF": {
+  "cost_usd": 0.00208,
+  "provider": "OpenAI"
+ },
+ "gen-1796934648-exLri4XgVpA6deKgcRIQ": {
+  "cost_usd": 0.002354,
+  "provider": "OpenAI"
+ },
+ "gen-1796934665-KrG4IXdz8pD8N6ThGLED": {
+  "cost_usd": 0.012886,
+  "provider": "OpenAI"
+ },
+ "gen-1796934672-A9cCCmuwWvl9Z0a6V2Kp": {
+  "cost_usd": 0.0040788,
+  "provider": "OpenAI"
+ },
+ "gen-1796934704-MQZbNtMFWA8tT3Q8q63G": {
+  "cost_usd": 0.0057588,
+  "provider": "OpenAI"
+ },
+ "gen-1796934713-RUFCvugw6xlPPp614tBr": {
+  "cost_usd": 0.0076838,
+  "provider": "OpenAI"
+ },
+ "gen-1796934718-2nrsxmgfQXrgJADaiBwr": {
+  "cost_usd": 0.0123326,
+  "provider": "OpenAI"
+ },
+ "gen-1796934736-OaRfExofOmji5rH2o5lF": {
+  "cost_usd": 0.0116865,
+  "provider": "OpenAI"
+ },
+ "gen-1796934743-jUUBYCgUJjjK6C1rPvHu": {
+  "cost_usd": 0.0156888,
+  "provider": "OpenAI"
+ },
+ "gen-1796934761-cYBGt47bYsXLjb01G89a": {
+  "cost_usd": 0.006266,
+  "provider": "OpenAI"
+ },
+ "gen-1796934787-lypZSKGI1yZtzBRpqOXk": {
+  "cost_usd": 0.013771,
+  "provider": "OpenAI"
+ },
+ "gen-1796934798-hxlAsOtiCYnvdvsqA2Fj": {
+  "cost_usd": 0.0079544,
+  "provider": "OpenAI"
+ },
+ "gen-1796934815-avWGrUsFgAdwe8t98Ytz": {
+  "cost_usd": 0.012506,
+  "provider": "OpenAI"
+ },
+ "gen-1796934816-FJKiCyrxHYJpfEQk8L0a": {
+  "cost_usd": 0.0026362,
+  "provider": "OpenAI"
+ },
+ "gen-1796934818-0iNUw3nM9BO2CUeyNhoL": {
+  "cost_usd": 0.0030043,
+  "provider": "OpenAI"
+ },
+ "gen-1796934833-w43bKroDBTl4jHlxP8wV": {
+  "cost_usd": 0.003082,
+  "provider": "OpenAI"
+ },
+ "gen-1796934852-up8IRhzBxYaIUYoGT4eu": {
+  "cost_usd": 0.013096,
+  "provider": "OpenAI"
+ },
+ "gen-1796934866-LgXJBEv91CJHGlbkHnwX": {
+  "cost_usd": 0.0046604,
+  "provider": "OpenAI"
+ },
+ "gen-1796934881-H3tc9F3T4xpPBWxjCm4c": {
+  "cost_usd": 0.001876,
+  "provider": "OpenAI"
+ },
+ "gen-1796934898-sjGpRuArdBJ9QLIWyvTB": {
+  "cost_usd": 0.005908,
+  "provider": "OpenAI"
+ },
+ "gen-1796934926-iRAIunw7MS24xYhyBItn": {
+  "cost_usd": 0.0132635,
+  "provider": "OpenAI"
+ },
+ "gen-1796934930-BRuZOkiLjOJtPX1EM6DL": {
+  "cost_usd": 0.006255,
+  "provider": "OpenAI"
+ },
+ "gen-1796934947-ud4tH1QFgBgu09z6aTny": {
+  "cost_usd": 0.013031,
+  "provider": "OpenAI"
+ },
+ "gen-1796934954-UVxLOg2LOkF24pJdM3Rt": {
+  "cost_usd": 0.0063327,
+  "provider": "OpenAI"
+ },
+ "gen-1796934972-jmkTCk7lVm4yjdim3SeO": {
+  "cost_usd": 0.001812,
+  "provider": "OpenAI"
+ },
+ "gen-1796934989-3xZz7b6eoAkgg4p2Hgc5": {
+  "cost_usd": 0.013106,
+  "provider": "OpenAI"
+ },
+ "gen-1796935001-DGzP23vqT2NG0fyo52DJ": {
+  "cost_usd": 0.0064184,
+  "provider": "OpenAI"
+ },
+ "gen-1796935003-hJkCnKcJyHts8HdSVZYo": {
+  "cost_usd": 0.0021891,
+  "provider": "OpenAI"
+ },
+ "gen-1796935019-d5vjQpETXNHVQ15XaiAB": {
+  "cost_usd": 0.001606,
+  "provider": "OpenAI"
+ },
+ "gen-1796935036-sSdZYRIR0i6w2ucyexx8": {
+  "cost_usd": 0.0129985,
+  "provider": "OpenAI"
+ },
+ "gen-1796935040-rEdO7ar5ZMHNligHriQ6": {
+  "cost_usd": 0.0033252,
+  "provider": "OpenAI"
+ },
+ "gen-1796935045-mvXPB9mf6i7ojxIxZuvY": {
+  "cost_usd": 0.0129394,
+  "provider": "OpenAI"
+ },
+ "gen-1796935060-fHKOZEcxUcjAA4IsArD6": {
+  "cost_usd": 0.002272,
+  "provider": "OpenAI"
+ },
+ "gen-1796935079-YMdZVHRsWWYfucO07yq5": {
+  "cost_usd": 0.0130335,
+  "provider": "OpenAI"
+ },
+ "gen-1796935087-PbmveAWT54EASOraIjAz": {
+  "cost_usd": 0.0083499,
+  "provider": "OpenAI"
+ },
+ "gen-1796935102-3qS9z6pM5pdRTv5CHOfG": {
+  "cost_usd": 0.002236,
+  "provider": "OpenAI"
+ },
+ "gen-1796935120-nLskjU02ImM4QIrbo2gF": {
+  "cost_usd": 0.00177,
+  "provider": "OpenAI"
+ },
+ "gen-1796935138-Y0w6cbs91y0ZK1efvaXU": {
+  "cost_usd": 0.012491,
+  "provider": "OpenAI"
+ },
+ "gen-1796935140-nzQD3yRd3LPw0giowNH5": {
+  "cost_usd": 0.0063656,
+  "provider": "OpenAI"
+ },
+ "gen-1796935160-NjA2kcs3iB9KKkafvIwS": {
+  "cost_usd": 0.013386,
+  "provider": "OpenAI"
+ },
+ "gen-1796935176-NaZg1fVeIzGBMwnQP06U": {
+  "cost_usd": 0.0059213,
+  "provider": "OpenAI"
+ },
+ "gen-1796935191-lOgTruFXD96D6hTxdHm5": {
+  "cost_usd": 0.006939,
+  "provider": "OpenAI"
+ },
+ "gen-1796935196-H06dn6fG5HKz0YxPhYwI": {
+  "cost_usd": 0.0202681,
+  "provider": "OpenAI"
+ },
+ "gen-1796935213-2gFJ1PRnadNkhVtELry5": {
+  "cost_usd": 0.0126112,
+  "provider": "OpenAI"
+ },
+ "gen-1796935225-JP1x2iqn5SSnxWS8DssD": {
+  "cost_usd": 0.0124503,
+  "provider": "OpenAI"
+ },
+ "gen-1796935230-N9Htng2zTe8x3SoSeBcC": {
+  "cost_usd": 0.0073405,
+  "provider": "OpenAI"
+ },
+ "gen-1796935247-0eOpS5M7cdryaXgb8xph": {
+  "cost_usd": 0.006214,
+  "provider": "OpenAI"
+ },
+ "gen-1796935271-BFDl9KvCqgZp4W00qtWX": {
+  "cost_usd": 0.007576,
+  "provider": "OpenAI"
+ },
+ "gen-1796935302-wxgDjamKhu6Xl4SoiJPr": {
+  "cost_usd": 0.013451,
+  "provider": "OpenAI"
+ },
+ "gen-1796935324-HlNcZrLEoSoZh3W1uKfd": {
+  "cost_usd": 0.0068094,
+  "provider": "OpenAI"
+ },
+ "gen-1796935341-UP1EiqStWgAaA51v54Bv": {
+  "cost_usd": 0.013146,
+  "provider": "OpenAI"
+ },
+ "gen-1796935349-g8np4hPXMvVurxJXbqjr": {
+  "cost_usd": 0.0065512,
+  "provider": "OpenAI"
+ },
+ "gen-1796935351-DVsD8hINXEJmHvjFLk8m": {
+  "cost_usd": 0.0029909,
+  "provider": "OpenAI"
+ },
+ "gen-1796935367-nrhLToT90lQOkR3pGh1K": {
+  "cost_usd": 0.002092,
+  "provider": "OpenAI"
+ },
+ "gen-1796935384-d7B5xOOcwntcshq67HUU": {
+  "cost_usd": 0.012516,
+  "provider": "OpenAI"
+ },
+ "gen-1796935386-qbSoLJ5cglbiAzPqhboR": {
+  "cost_usd": 0.0020479,
+  "provider": "OpenAI"
+ },
+ "gen-1796935402-5Mi5fBXFrZi6OuChb7cp": {
+  "cost_usd": 0.0059206,
+  "provider": "OpenAI"
+ },
+ "gen-1796935417-QDw4LL9QrY4J9VV1meBD": {
+  "cost_usd": 0.002036,
+  "provider": "OpenAI"
+ },
+ "gen-1796935433-hjKW2D0lBxenzzVErdBA": {
+  "cost_usd": 0.003338,
+  "provider": "OpenAI"
+ },
+ "gen-1796935455-Ga5LiyyauqmeUQO5KsoQ": {
+  "cost_usd": 0.0133435,
+  "provider": "OpenAI"
+ },
+ "gen-1796935477-BaEBq8nicecBSdka7qHk": {
+  "cost_usd": 0.0052275,
+  "provider": "OpenAI"
+ },
+ "gen-1796935492-iSEi2GrH3tP2SitRUOH9": {
+  "cost_usd": 0.001752,
+  "provider": "OpenAI"
+ },
+ "gen-1796935509-a4iNjc2c7CcaJ8RUlp6W": {
+  "cost_usd": 0.013011,
+  "provider": "OpenAI"
+ },
+ "gen-1796935517-GSIV4a1vhg7OJNykXoky": {
+  "cost_usd": 0.0077552,
+  "provider": "OpenAI"
+ },
+ "gen-1796935602-MUf1s6XRR9wIfUFB7sFa": {
+  "cost_usd": 0.013036,
+  "provider": "OpenAI"
+ },
+ "gen-1796935615-hk93Pp75k44cr6PeKmgI": {
+  "cost_usd": 0.0056809,
+  "provider": "OpenAI"
+ },
+ "gen-1796935617-AjMYPV9rQy0stuVDEfr2": {
+  "cost_usd": 0.0020796,
+  "provider": "OpenAI"
+ },
+ "gen-1796935662-Cj9vqkJYov4jd5VoJ3co": {
+  "cost_usd": 0.001946,
+  "provider": "OpenAI"
+ },
+ "gen-1796935710-2jwddKccDrunbhOLypB5": {
+  "cost_usd": 0.001892,
+  "provider": "OpenAI"
+ },
+ "gen-1796935758-EFlKtiAje8eAbEV2M3w2": {
+  "cost_usd": 0.0133885,
+  "provider": "OpenAI"
+ },
+ "gen-1796935766-D2ZlXj6gNsnF4Tq6H08G": {
+  "cost_usd": 0.0104252,
+  "provider": "OpenAI"
+ },
+ "gen-1796935830-fbtEPCo2BbkfBbtEGQM2": {
+  "cost_usd": 0.0130135,
+  "provider": "OpenAI"
+ },
+ "gen-1796935838-yWu2AXTW76pfgNQrBkjj": {
+  "cost_usd": 0.0078249,
+  "provider": "OpenAI"
+ },
+ "gen-1796935854-O08TWE0ACY9D0ZyLSxPg": {
+  "cost_usd": 0.003326,
+  "provider": "OpenAI"
+ },
+ "gen-1796935873-YpN4VlPgbsgKKFcg5gU9": {
+  "cost_usd": 0.013041,
+  "provider": "OpenAI"
+ },
+ "gen-1796935876-GN6CakvPAvGtGwloHPDq": {
+  "cost_usd": 0.0055556,
+  "provider": "OpenAI"
+ },
+ "gen-1796935879-AxjKYmmXFSKVz738CeYI": {
+  "cost_usd": 0.0053765,
+  "provider": "OpenAI"
+ },
+ "gen-1796935894-y0ZPiMdRf4mZRHec2VsR": {
+  "cost_usd": 0.00249,
+  "provider": "OpenAI"
+ },
+ "gen-1796935912-L34BFX31xkkgwHww34fy": {
+  "cost_usd": 0.004734,
+  "provider": "OpenAI"
+ },
+ "gen-1796935935-zIlUeBWQRBGK6h0xgzyp": {
+  "cost_usd": 0.013346,
+  "provider": "OpenAI"
+ },
+ "gen-1796935943-4t2tcDcFMWYJn4Wc8YDc": {
+  "cost_usd": 0.0059213,
+  "provider": "OpenAI"
+ },
+ "gen-1796935960-ULwkt4UfDb897neAeLbV": {
+  "cost_usd": 0.0063311,
+  "provider": "OpenAI"
+ },
+ "gen-1796935968-5XuXVgqx22s7HOPqYxRP": {
+  "cost_usd": 0.0177492,
+  "provider": "OpenAI"
+ },
+ "gen-1796935972-DY0hlXvCpppkrZ2Y3XRS": {
+  "cost_usd": 0.0075606,
+  "provider": "OpenAI"
+ },
+ "gen-1796935977-Gp48rFNGZqBl9yxFXex9": {
+  "cost_usd": 0.0052801,
+  "provider": "OpenAI"
+ },
+ "gen-1796935985-AhPlnu0g1bYV0jcX41q9": {
+  "cost_usd": 0.005196,
+  "provider": "OpenAI"
+ },
+ "gen-1796936012-FBmzPPvZvkYlWUCRB8OE": {
+  "cost_usd": 0.013671,
+  "provider": "OpenAI"
+ },
+ "gen-1796936023-vAQ3YQUA1t3n2UDwch0R": {
+  "cost_usd": 0.0082544,
+  "provider": "OpenAI"
+ },
+ "gen-1796936041-yxNDBKPKVcb3UcXyLder": {
+  "cost_usd": 0.013166,
+  "provider": "OpenAI"
+ },
+ "gen-1796936057-1wncBzvfTcRVbhQpUe96": {
+  "cost_usd": 0.0042537,
+  "provider": "OpenAI"
+ },
+ "gen-1796936059-SKtl7a8LcRzI8o8X8Y79": {
+  "cost_usd": 0.002929,
+  "provider": "OpenAI"
+ },
+ "gen-1796936074-Gg5VwpGzvtcJKt8gQMFq": {
+  "cost_usd": 0.002432,
+  "provider": "OpenAI"
+ },
+ "gen-1796936092-TzD3No9D9zYkQazgAfUp": {
+  "cost_usd": 0.001826,
+  "provider": "OpenAI"
+ },
+ "gen-1796936109-FsIWocjrSftTXvn5CTiT": {
+  "cost_usd": 0.012476,
+  "provider": "OpenAI"
+ },
+ "gen-1796936110-XjYo6IM9CnJRSRTx3XBI": {
+  "cost_usd": 0.0030254,
+  "provider": "OpenAI"
+ },
+ "gen-1796936126-pyb6qb1YyoP4dwRo8ca8": {
+  "cost_usd": 0.0132935,
+  "provider": "OpenAI"
+ },
+ "gen-1796936131-tGmDxtASWVjWjL2xKCd7": {
+  "cost_usd": 0.0061325,
+  "provider": "OpenAI"
+ },
+ "gen-1796936146-5I6wn5M1T1RMCEGTW0BI": {
+  "cost_usd": 0.003998,
+  "provider": "OpenAI"
+ },
+ "gen-1796936169-g1nC4eWm5OKZ1Pwg6jHe": {
+  "cost_usd": 0.013171,
+  "provider": "OpenAI"
+ },
+ "gen-1796936176-iL7kEgKAznDjzJtKxGxS": {
+  "cost_usd": 0.0066102,
+  "provider": "OpenAI"
+ },
+ "gen-1796936192-1aPgRlhexfFf7XLdZrDg": {
+  "cost_usd": 0.002272,
+  "provider": "OpenAI"
+ },
+ "gen-1796936219-ZxNqSwUamRraqDC6j3nC": {
+  "cost_usd": 0.001666,
+  "provider": "OpenAI"
+ },
+ "gen-1796936236-RZ3gBtfnppELuZFkdASa": {
+  "cost_usd": 0.013026,
+  "provider": "OpenAI"
+ },
+ "gen-1796936248-4WAMqV3zoFfVGFyqzqBC": {
+  "cost_usd": 0.0061734,
+  "provider": "OpenAI"
+ },
+ "gen-1796936252-gwUQmtJMPFQkecjVtF6D": {
+  "cost_usd": 0.0059461,
+  "provider": "OpenAI"
+ },
+ "gen-1796936268-DlZeT7rmpJg3ejws44gr": {
+  "cost_usd": 0.0132585,
+  "provider": "OpenAI"
+ },
+ "gen-1796936276-ntIilsfJlbow8X8Wqprs": {
+  "cost_usd": 0.0113427,
+  "provider": "OpenAI"
+ },
+ "gen-1796936291-rqoEnmKYS4YDTa1KCVVk": {
+  "cost_usd": 0.001802,
+  "provider": "OpenAI"
+ },
+ "gen-1796936307-f0ZmBc4zyCmdBJiGEDeR": {
+  "cost_usd": 0.003926,
+  "provider": "OpenAI"
+ },
+ "gen-1796936328-J6ge667kjbAuWjpRaGvA": {
+  "cost_usd": 0.0131135,
+  "provider": "OpenAI"
+ },
+ "gen-1796936343-r6BspIkSBAruRyfxKYr3": {
+  "cost_usd": 0.0081574,
+  "provider": "OpenAI"
+ },
+ "gen-1796936358-tDopzYtBREhaU0a2ZYQl": {
+  "cost_usd": 0.00249,
+  "provider": "OpenAI"
+ },
+ "gen-1796936376-25lKYGpX3KxtYkrAxs2t": {
+  "cost_usd": 0.012981,
+  "provider": "OpenAI"
+ },
+ "gen-1796936379-4ybQJ0ixvyN1xCZpX6Yj": {
+  "cost_usd": 0.0085656,
+  "provider": "OpenAI"
+ },
+ "gen-1796936394-artJLTN5Q5H9fY67O4kz": {
+  "cost_usd": 0.012976,
+  "provider": "OpenAI"
+ },
+ "gen-1796936412-c1xmt3ViI5cjmnnI1asM": {
+  "cost_usd": 0.0053738,
+  "provider": "OpenAI"
+ },
+ "gen-1796936419-W5fPIZv2QYSoadbHOepv": {
+  "cost_usd": 0.0048475,
+  "provider": "OpenAI"
+ },
+ "gen-1796936446-O9to41snuZQKYTDDre61": {
+  "cost_usd": 0.0047425,
+  "provider": "OpenAI"
+ },
+ "gen-1796936448-FsbvseKc8terr3Ij7xuU": {
+  "cost_usd": 0.0028315,
+  "provider": "OpenAI"
+ },
+ "gen-1796936478-zEYmrVBiLsRQZqfYk3LJ": {
+  "cost_usd": 0.003374,
+  "provider": "OpenAI"
+ },
+ "gen-1796936496-ecesvT8xgwXTT51MRnFm": {
+  "cost_usd": 0.004796,
+  "provider": "OpenAI"
+ },
+ "gen-1796936551-dHFI1zn9nEiLL2EZofhj": {
+  "cost_usd": 0.013311,
+  "provider": "OpenAI"
+ },
+ "gen-1796936566-H0otz7bbtaZer3mwh7Wj": {
+  "cost_usd": 0.0078969,
+  "provider": "OpenAI"
+ },
+ "gen-1796936582-wKjuO72ZVr3PEj9GIWbr": {
+  "cost_usd": 0.002552,
+  "provider": "OpenAI"
+ },
+ "gen-1796936602-XA9aGNIXwjZ0H0oURMlo": {
+  "cost_usd": 0.013146,
+  "provider": "OpenAI"
+ },
+ "gen-1796936605-iqwHp1Tbvt5fheKCS0Kl": {
+  "cost_usd": 0.0064312,
+  "provider": "OpenAI"
+ },
+ "gen-1796936621-oG3HNPguaYubGy7JBNQa": {
+  "cost_usd": 0.001866,
+  "provider": "OpenAI"
+ },
+ "gen-1796936638-xUTJI41pivLxB3TYHThn": {
+  "cost_usd": 0.013506,
+  "provider": "OpenAI"
+ },
+ "gen-1796936642-NRbOnHwYp8NLAGdW8rCh": {
+  "cost_usd": 0.0046829,
+  "provider": "OpenAI"
+ },
+ "gen-1796936644-avngiIbeUrSEoOQEg5c7": {
+  "cost_usd": 0.0026862,
+  "provider": "OpenAI"
+ },
+ "gen-1796936659-y8krydcZW4pyB1jsdHpU": {
+  "cost_usd": 0.004118,
+  "provider": "OpenAI"
+ },
+ "gen-1796936685-tpNO6vCJolkEgaxSa11R": {
+  "cost_usd": 0.0129835,
+  "provider": "OpenAI"
+ },
+ "gen-1796936693-WQsY3ukmNTYllOoIXZPU": {
+  "cost_usd": 0.0055775,
+  "provider": "OpenAI"
+ },
+ "gen-1796936709-twgRppJMyApPCmmlS6sP": {
+  "cost_usd": 0.012441,
+  "provider": "OpenAI"
+ },
+ "gen-1796936716-4q20TznbvHfSBpRN5y7s": {
+  "cost_usd": 0.0039952,
+  "provider": "OpenAI"
+ },
+ "gen-1796936718-PWwCn4BPZDod9anTssrB": {
+  "cost_usd": 0.0029602,
+  "provider": "OpenAI"
+ },
+ "gen-1796936733-4gC3ysPcEkqwXY54liau": {
+  "cost_usd": 0.002122,
+  "provider": "OpenAI"
+ },
+ "gen-1796936749-GgJOgqWCIyauiHtf1cs6": {
+  "cost_usd": 0.001636,
+  "provider": "OpenAI"
+ },
+ "gen-1796936766-vQg2LojFOtbXSf9qtQEx": {
+  "cost_usd": 0.013096,
+  "provider": "OpenAI"
+ },
+ "gen-1796936782-Opv6jaqZU9UkQBu7pL3n": {
+  "cost_usd": 0.0059109,
+  "provider": "OpenAI"
+ },
+ "gen-1796936784-a3Mzbam7S5frGppD5ekb": {
+  "cost_usd": 0.0021688,
+  "provider": "OpenAI"
+ },
+ "gen-1796936801-2u52HRxNXTm6m8X1m71F": {
+  "cost_usd": 0.0129385,
+  "provider": "OpenAI"
+ },
+ "gen-1796936806-v7mpSprDP0fjgTwmQPAa": {
+  "cost_usd": 0.0026427,
+  "provider": "OpenAI"
+ },
+ "gen-1796936809-p7SjQOSXN7LybNLFsYJF": {
+  "cost_usd": 0.0092278,
+  "provider": "OpenAI"
+ },
+ "gen-1796936824-TYl4Lc87U7qoRKBQroLD": {
+  "cost_usd": 0.001662,
+  "provider": "OpenAI"
+ },
+ "gen-1796936840-TaOY2UqPBgAinYHpl8Vq": {
+  "cost_usd": 0.003326,
+  "provider": "OpenAI"
+ },
+ "gen-1796936863-4QiyFIeAuRZqwgHm4qh1": {
+  "cost_usd": 0.0133135,
+  "provider": "OpenAI"
+ },
+ "gen-1796936880-yhqnnJILtpxpImaDM4Ud": {
+  "cost_usd": 0.0086374,
+  "provider": "OpenAI"
+ },
+ "gen-1796936882-ljPMD4LTxUuPO6alS0ee": {
+  "cost_usd": 0.002621,
+  "provider": "OpenAI"
+ },
+ "gen-1796936897-67QIdYoPHYI5LqbQ4p8K": {
+  "cost_usd": 0.00189,
+  "provider": "OpenAI"
+ },
+ "gen-1796936914-meZqJ889c9BZxsF4GAgm": {
+  "cost_usd": 0.012511,
+  "provider": "OpenAI"
+ },
+ "gen-1796936917-mWV113iaxd0dZpZTdniE": {
+  "cost_usd": 0.0053606,
+  "provider": "OpenAI"
+ },
+ "gen-1796936932-igf8dPgR2fez3NZzvlqS": {
+  "cost_usd": 0.013416,
+  "provider": "OpenAI"
+ },
+ "gen-1796936960-gUOSJ98gwKFyjwAJ2oxw": {
+  "cost_usd": 0.0074938,
+  "provider": "OpenAI"
+ },
+ "gen-1796936978-tZuohCS25kI7FlbeSxDL": {
+  "cost_usd": 0.0067697,
+  "provider": "OpenAI"
+ },
+ "gen-1796936982-s2EHFTe9t8TJOveXBg2X": {
+  "cost_usd": 0.0052213,
+  "provider": "OpenAI"
+ },
+ "gen-1796936998-mx6nDmRPAJwKrPQGmIBM": {
+  "cost_usd": 0.003714,
+  "provider": "OpenAI"
+ },
+ "gen-1796937019-B74w4cmGnZSuqrDvV5Uf": {
+  "cost_usd": 0.004256,
+  "provider": "OpenAI"
+ },
+ "gen-1796937044-IoAWe2sM7Z6ZQQTPq5IU": {
+  "cost_usd": 0.013681,
+  "provider": "OpenAI"
+ },
+ "gen-1796937069-UOvX24vE0pflrF0HaBba": {
+  "cost_usd": 0.0080469,
+  "provider": "OpenAI"
+ },
+ "gen-1796937075-xt0nBCKUNWnmk78PPDl3": {
+  "cost_usd": 0.0065908,
+  "provider": "OpenAI"
+ },
+ "gen-1796937089-1JMhddLyqX7EKb6yD2Lg": {
+  "cost_usd": 0.002512,
+  "provider": "OpenAI"
+ },
+ "gen-1796937108-qmJUmWTCtPfqvmj3QP6R": {
+  "cost_usd": 0.013136,
+  "provider": "OpenAI"
+ },
+ "gen-1796937112-tZ0Or86LKUHlaemDMJ7J": {
+  "cost_usd": 0.0061662,
+  "provider": "OpenAI"
+ },
+ "gen-1796937113-TRaS7FzJxtS5Nw5barBK": {
+  "cost_usd": 0.0030755,
+  "provider": "OpenAI"
+ },
+ "gen-1796937129-vpcBN3OL9XlAmEIXzQGv": {
+  "cost_usd": 0.013546,
+  "provider": "OpenAI"
+ },
+ "gen-1796937148-Wfw2w5LR5ao4dr2diQ3Z": {
+  "cost_usd": 0.0057729,
+  "provider": "OpenAI"
+ },
+ "gen-1796937164-1zJTVLLJa16tDBsxoNus": {
+  "cost_usd": 0.001946,
+  "provider": "OpenAI"
+ },
+ "gen-1796937180-98hN34xsDmxvO21wp8gb": {
+  "cost_usd": 0.004508,
+  "provider": "OpenAI"
+ },
+ "gen-1796937206-OH4Mvpjy8Prf54RananT": {
+  "cost_usd": 0.0132735,
+  "provider": "OpenAI"
+ },
+ "gen-1796937218-q5MxPUCKKBk6Aid4gKlU": {
+  "cost_usd": 0.006625,
+  "provider": "OpenAI"
+ },
+ "gen-1796937234-dsqab1DprBZcF8gpXL3F": {
+  "cost_usd": 0.013091,
+  "provider": "OpenAI"
+ },
+ "gen-1796937256-dDdo8s7bnVWZNqCrzKCl": {
+  "cost_usd": 0.0066127,
+  "provider": "OpenAI"
+ },
+ "gen-1796937272-6UvB2zV9lBI9DWmMx9CT": {
+  "cost_usd": 0.001902,
+  "provider": "OpenAI"
+ },
+ "gen-1796937289-6jJoqNNbhXMgZTm0npFV": {
+  "cost_usd": 0.013536,
+  "provider": "OpenAI"
+ },
+ "gen-1796937307-bEHbANqXvMWUd2JJcEHJ": {
+  "cost_usd": 0.0063434,
+  "provider": "OpenAI"
+ },
+ "gen-1796937309-QBxXiv7uwQvepBDTocqU": {
+  "cost_usd": 0.0021161,
+  "provider": "OpenAI"
+ },
+ "gen-1796937332-nyDRWnp05CUDA2vKsYIk": {
+  "cost_usd": 0.001536,
+  "provider": "OpenAI"
+ },
+ "gen-1796937348-317lYEVNy4fpSJoYbjVI": {
+  "cost_usd": 0.002372,
+  "provider": "OpenAI"
+ },
+ "gen-1796937376-7POMzThTRen1hx3iC53x": {
+  "cost_usd": 0.0129585,
+  "provider": "OpenAI"
+ },
+ "gen-1796937395-OPef4sSTsO2XCucm3Qk0": {
+  "cost_usd": 0.0107302,
+  "provider": "OpenAI"
+ },
+ "gen-1796937411-LGaFF6tRZ4LofekqupS7": {
+  "cost_usd": 0.002396,
+  "provider": "OpenAI"
+ },
+ "gen-1796937428-Yqok4ybVgrBS83nb4mzN": {
+  "cost_usd": 0.0133235,
+  "provider": "OpenAI"
+ },
+ "gen-1796937432-AEjNSZRAvIFCjPZbKd1e": {
+  "cost_usd": 0.0074274,
+  "provider": "OpenAI"
+ },
+ "gen-1796937434-ouFip7Noc79r1EQJiJR5": {
+  "cost_usd": 0.0026226,
+  "provider": "OpenAI"
+ },
+ "gen-1796937451-TAJC2I7dIXCJEIZLOCsv": {
+  "cost_usd": 0.00234,
+  "provider": "OpenAI"
+ },
+ "gen-1796937468-Ri2qBB5t5ZWQuAAbA7zz": {
+  "cost_usd": 0.013141,
+  "provider": "OpenAI"
+ },
+ "gen-1796937493-4Jo7IeoSGJYbr36Ewjzj": {
+  "cost_usd": 0.0091431,
+  "provider": "OpenAI"
+ },
+ "gen-1796937511-o6iAgudl9RSVXB6boHTq": {
+  "cost_usd": 0.013206,
+  "provider": "OpenAI"
+ },
+ "gen-1796937520-vitimcLRQb93tjKIPk6m": {
+  "cost_usd": 0.0055013,
+  "provider": "OpenAI"
+ },
+ "gen-1796937524-fjukBeXfZ7jxwQena47h": {
+  "cost_usd": 0.0047749,
+  "provider": "OpenAI"
+ },
+ "gen-1796937539-8S8q4gQMiy55iWiGnyK0": {
+  "cost_usd": 0.0054147,
+  "provider": "OpenAI"
+ },
+ "gen-1796937543-Hwnzld3sFeLIvXNFJBj9": {
+  "cost_usd": 0.002649,
+  "provider": "OpenAI"
+ },
+ "gen-1796937555-tbkQSK0LLhc39AWVjonL": {
+  "cost_usd": 0.004914,
+  "provider": "OpenAI"
+ },
+ "gen-1796937577-j2hXP4h620CVMq8q58yM": {
+  "cost_usd": 0.006036,
+  "provider": "OpenAI"
+ },
+ "gen-1796937606-Ri82IWipuwy52lO1ZjeJ": {
+  "cost_usd": 0.013671,
+  "provider": "OpenAI"
+ },
+ "gen-1796937621-Lv4W7sCePTf0Te1Pkt0G": {
+  "cost_usd": 0.0079019,
+  "provider": "OpenAI"
+ },
+ "gen-1796937627-GXnDbBHrVcLla4Xn347D": {
+  "cost_usd": 0.006635,
+  "provider": "OpenAI"
+ },
+ "gen-1796937675-NzY3dCCWNiCpxRK74tMG": {
+  "cost_usd": 0.013166,
+  "provider": "OpenAI"
+ },
+ "gen-1796937685-RPc7wRuDkjjCTOEjbyGS": {
+  "cost_usd": 0.0042537,
+  "provider": "OpenAI"
+ },
+ "gen-1796937687-oySVKAWUpSFrszoQX7w2": {
+  "cost_usd": 0.003179,
+  "provider": "OpenAI"
+ },
+ "gen-1796937702-g5278Pui1LN3j3HreOEO": {
+  "cost_usd": 0.002382,
+  "provider": "OpenAI"
+ },
+ "gen-1796937720-a5Zbb8Wf6hVuJSNDiLkN": {
+  "cost_usd": 0.002116,
+  "provider": "OpenAI"
+ },
+ "gen-1796937737-qn94IXoFkpXDSzOwbDUw": {
+  "cost_usd": 0.012516,
+  "provider": "OpenAI"
+ },
+ "gen-1796937740-AAdfASXvGe1HQxq2OCyH": {
+  "cost_usd": 0.0024679,
+  "provider": "OpenAI"
+ },
+ "gen-1796937758-ngrhNr0TR2I7VwrAZY1t": {
+  "cost_usd": 0.0082056,
+  "provider": "OpenAI"
+ },
+ "gen-1796937774-ECfX4GpJV5XQzrVa0uI8": {
+  "cost_usd": 0.002748,
+  "provider": "OpenAI"
+ },
+ "gen-1796937793-w9wa3pO147AgTMmijXV6": {
+  "cost_usd": 0.0132135,
+  "provider": "OpenAI"
+ },
+ "gen-1796937797-SVb0n2zrDWxHbCBETrJj": {
+  "cost_usd": 0.0039925,
+  "provider": "OpenAI"
+ },
+ "gen-1796937813-soeFNXDMqKg9BcbjgMF2": {
+  "cost_usd": 0.013111,
+  "provider": "OpenAI"
+ },
+ "gen-1796937848-olHPKaqv6swyEGAYhvKM": {
+  "cost_usd": 0.0062352,
+  "provider": "OpenAI"
+ },
+ "gen-1796937873-lZxo3abdD4EtV8gTQcDO": {
+  "cost_usd": 0.001702,
+  "provider": "OpenAI"
+ },
+ "gen-1796937921-VN0eItPNZmYJY7pNG9Pl": {
+  "cost_usd": 0.013076,
+  "provider": "OpenAI"
+ },
+ "gen-1796937933-dmjMrtlKDUFVvzeqg1kK": {
+  "cost_usd": 0.0060284,
+  "provider": "OpenAI"
+ },
+ "gen-1796937960-cVHkxTiJQUgb3qwsU2Ql": {
+  "cost_usd": 0.0017205,
+  "provider": "OpenAI"
+ },
+ "gen-1796937963-ci6iq2sxMqaHBwfmAdPK": {
+  "cost_usd": 0.0022228,
+  "provider": "OpenAI"
+ },
+ "gen-1796938016-9CN2nl4GtfqBFF5Yhi5m": {
+  "cost_usd": 0.002016,
+  "provider": "OpenAI"
+ },
+ "gen-1796938064-sRqdnZAAOuFlQgjBHutD": {
+  "cost_usd": 0.0133785,
+  "provider": "OpenAI"
+ },
+ "gen-1796938086-aE6UMLJzsZhjrvkLOwqT": {
+  "cost_usd": 0.0115052,
+  "provider": "OpenAI"
+ },
+ "gen-1796938132-Ol9W6Q09mYa73GPFumwi": {
+  "cost_usd": 0.001582,
+  "provider": "OpenAI"
+ },
+ "gen-1796938149-6rajcCs6yWPFSyvOn7FH": {
+  "cost_usd": 0.0130135,
+  "provider": "OpenAI"
+ },
+ "gen-1796938161-y4ZnccBS3rpgWcU2YCPG": {
+  "cost_usd": 0.0077249,
+  "provider": "OpenAI"
+ },
+ "gen-1796938187-PZ9v2mtMFn3hFD0jlagX": {
+  "cost_usd": 0.001876,
+  "provider": "OpenAI"
+ },
+ "gen-1796938215-dbmmh1U6uRB1VHCKBNgn": {
+  "cost_usd": 0.013451,
+  "provider": "OpenAI"
+ },
+ "gen-1796938219-ljmGv7W8n5rJyrMOxWUK": {
+  "cost_usd": 0.0096831,
+  "provider": "OpenAI"
+ },
+ "gen-1796938302-BWxZg8qDcGR6B45GHAyj": {
+  "cost_usd": 0.00191,
+  "provider": "OpenAI"
+ },
+ "gen-1796938320-sOCgWxyGaIIw0BmJP3ik": {
+  "cost_usd": 0.013326,
+  "provider": "OpenAI"
+ },
+ "gen-1796938342-xbOeNrpr5hcqjiSN8b5l": {
+  "cost_usd": 0.0057513,
+  "provider": "OpenAI"
+ },
+ "gen-1796938350-BoIhdIaw1rkaoW96Ry3A": {
+  "cost_usd": 0.0067694,
+  "provider": "OpenAI"
+ },
+ "gen-1796938356-C5WqRWdYJrul4s7uGpr2": {
+  "cost_usd": 0.0057441,
+  "provider": "OpenAI"
+ },
+ "gen-1796938358-19SfuzQVNGsuQRsx7j7D": {
+  "cost_usd": 0.002622,
+  "provider": "OpenAI"
+ },
+ "gen-1796938386-wQKlPKiwQgwJkRkwxLb8": {
+  "cost_usd": 0.003824,
+  "provider": "OpenAI"
+ },
+ "gen-1796938415-DDhEK5AWdz3mCTayvKSx": {
+  "cost_usd": 0.005176,
+  "provider": "OpenAI"
+ },
+ "gen-1796938448-AwdFnrjcgBl7qcksBIUx": {
+  "cost_usd": 0.013681,
+  "provider": "OpenAI"
+ },
+ "gen-1796938464-hnRImJSD8lLNEiJrgcUg": {
+  "cost_usd": 0.0066969,
+  "provider": "OpenAI"
+ },
+ "gen-1796938467-aKnmLejqOCxIKlyXaOSs": {
+  "cost_usd": 0.003145,
+  "provider": "OpenAI"
+ },
+ "gen-1796938484-YDHAj93NNlve0axWsL9S": {
+  "cost_usd": 0.002442,
+  "provider": "OpenAI"
+ },
+ "gen-1796938502-QHzg5EteeJPD6s8kmqhg": {
+  "cost_usd": 0.013166,
+  "provider": "OpenAI"
+ },
+ "gen-1796938512-v8ezd9011hz6vPHnuQ6v": {
+  "cost_usd": 0.0042537,
+  "provider": "OpenAI"
+ },
+ "gen-1796938514-cCABoicYjVrueiYz95Ug": {
+  "cost_usd": 0.003139,
+  "provider": "OpenAI"
+ },
+ "gen-1796938529-EoCvcDGo1npIdqPK28IC": {
+  "cost_usd": 0.002196,
+  "provider": "OpenAI"
+ },
+ "gen-1796938547-S5Dh7aLy0p1NzharDQ10": {
+  "cost_usd": 0.013516,
+  "provider": "OpenAI"
+ },
+ "gen-1796938560-GuPxYlaeTPwypzgFr9hY": {
+  "cost_usd": 0.0065329,
+  "provider": "OpenAI"
+ },
+ "gen-1796938576-JSkDmT4atw9z35e1z1gQ": {
+  "cost_usd": 0.003778,
+  "provider": "OpenAI"
+ },
+ "gen-1796938599-ClpkVSuTWQN3HIB8aeeG": {
+  "cost_usd": 0.0133535,
+  "provider": "OpenAI"
+ },
+ "gen-1796938616-2BOZxF2rN5tqdZmkAvY5": {
+  "cost_usd": 0.00471,
+  "provider": "OpenAI"
+ },
+ "gen-1796938632-VKyB6RtjhJjnYeLZghVx": {
+  "cost_usd": 0.001482,
+  "provider": "OpenAI"
+ },
+ "gen-1796938649-Lkl25lrwAfvJqYzWYEL5": {
+  "cost_usd": 0.013031,
+  "provider": "OpenAI"
+ },
+ "gen-1796938658-KysezWHsEZik8azzHANW": {
+  "cost_usd": 0.0062227,
+  "provider": "OpenAI"
+ },
+ "gen-1796938673-07aNqQEnnWMwXNPgg7JW": {
+  "cost_usd": 0.013036,
+  "provider": "OpenAI"
+ },
+ "gen-1796938688-KiK1KXejJTWELbUXsMqR": {
+  "cost_usd": 0.0053034,
+  "provider": "OpenAI"
+ },
+ "gen-1796938691-WtdBMAOzC1l284kvww0Z": {
+  "cost_usd": 0.0021045,
+  "provider": "OpenAI"
+ },
+ "gen-1796938707-RmaNutgdzon8vsefqDxI": {
+  "cost_usd": 0.001636,
+  "provider": "OpenAI"
+ },
+ "gen-1796938723-s0UbZoZkPEcXEAZ2S4XN": {
+  "cost_usd": 0.001472,
+  "provider": "OpenAI"
+ },
+ "gen-1796938740-sFpUkr5DsLHzSoXJhluJ": {
+  "cost_usd": 0.0133685,
+  "provider": "OpenAI"
+ },
+ "gen-1796938768-O65560wRvkw2JwuaiyHF": {
+  "cost_usd": 0.0104277,
+  "provider": "OpenAI"
+ },
+ "gen-1796938785-O02ruEIuKSus6lbOcdUT": {
+  "cost_usd": 0.0130135,
+  "provider": "OpenAI"
+ },
+ "gen-1796938816-7S4O1iF3nQQFMReTSCHe": {
+  "cost_usd": 0.0077949,
+  "provider": "OpenAI"
+ },
+ "gen-1796938832-l1sjOOsI1pRXfoPj1ysN": {
+  "cost_usd": 0.003166,
+  "provider": "OpenAI"
+ },
+ "gen-1796938851-0poxdE3p2Zg1MF77ERrr": {
+  "cost_usd": 0.013021,
+  "provider": "OpenAI"
+ },
+ "gen-1796938855-Lyoom4ScgCyQres8i2IQ": {
+  "cost_usd": 0.0084156,
+  "provider": "OpenAI"
+ },
+ "gen-1796938870-jPPa1HuxUSw6c4aA7etW": {
+  "cost_usd": 0.00227,
+  "provider": "OpenAI"
+ },
+ "gen-1796938884-NFva09aVGmHQeKhnF3UK": {
+  "cost_usd": 0.003924,
+  "provider": "OpenAI"
+ },
+ "gen-1796938903-enzz79iCI7iythu11X3n": {
+  "cost_usd": 0.012406,
+  "provider": "OpenAI"
+ },
+ "gen-1796938910-w51GJiXglaYlX6Mxw6jf": {
+  "cost_usd": 0.0036338,
+  "provider": "OpenAI"
+ },
+ "gen-1796938915-HkuLhdOtuJG39r3tbrNe": {
+  "cost_usd": 0.0064091,
+  "provider": "OpenAI"
+ },
+ "gen-1796938949-0SYigc7LgCKZawr5nxDj": {
+  "cost_usd": 0.0074424,
+  "provider": "OpenAI"
+ },
+ "gen-1796938953-kZqmR9Oz8fuJFk7UBEkH": {
+  "cost_usd": 0.0066191,
+  "provider": "OpenAI"
+ },
+ "gen-1796938971-OgWiH7A2m6xAGGU6s1wv": {
+  "cost_usd": 0.013731,
+  "provider": "OpenAI"
+ },
+ "gen-1796938992-e9d0Cp2Dj9yDCHhu1hxi": {
+  "cost_usd": 0.0081919,
+  "provider": "OpenAI"
+ },
+ "gen-1796939008-FEaezE9NAkI0JbZDfuKt": {
+  "cost_usd": 0.005416,
+  "provider": "OpenAI"
+ },
+ "gen-1796939032-bxyaea4hvzmLoA2SV8AC": {
+  "cost_usd": 0.002012,
+  "provider": "OpenAI"
+ },
+ "gen-1796939050-6dYwk1ABtBmzGkTTaT8u": {
+  "cost_usd": 0.013166,
+  "provider": "OpenAI"
+ },
+ "gen-1796939053-djguTUgpRuGW0Fmw1YlN": {
+  "cost_usd": 0.0042537,
+  "provider": "OpenAI"
+ },
+ "gen-1796939055-XucYqeqjXBFFJecZEGS4": {
+  "cost_usd": 0.002979,
+  "provider": "OpenAI"
+ },
+ "gen-1796939107-7aRHoS6EbCbgg0qJDyVR": {
+  "cost_usd": 0.001826,
+  "provider": "OpenAI"
+ },
+ "gen-1796939124-PAZW9pIUwGf5gg2fit64": {
+  "cost_usd": 0.012516,
+  "provider": "OpenAI"
+ },
+ "gen-1796939127-TX3IcgXcNoKbF6Pd7NVV": {
+  "cost_usd": 0.0019879,
+  "provider": "OpenAI"
+ },
+ "gen-1796939144-xsq9E1Alv8CdEMR5c1ly": {
+  "cost_usd": 0.0066856,
+  "provider": "OpenAI"
+ },
+ "gen-1796939171-HslKbpYoJ2e0tGOwptJJ": {
+  "cost_usd": 0.0132835,
+  "provider": "OpenAI"
+ },
+ "gen-1796939176-eRVHI6DHaUAyTQSsn87n": {
+  "cost_usd": 0.00552,
+  "provider": "OpenAI"
+ },
+ "gen-1796939191-iZBO3mUpBbfCgftJ27Fs": {
+  "cost_usd": 0.003758,
+  "provider": "OpenAI"
+ },
+ "gen-1796939243-XDSmOi4mpFVA53trAt8J": {
+  "cost_usd": 0.001762,
+  "provider": "OpenAI"
+ },
+ "gen-1796939260-yRjCJmIVYpLrVsEahdh3": {
+  "cost_usd": 0.012991,
+  "provider": "OpenAI"
+ },
+ "gen-1796939267-QQ9Ez097Pq3k3sk09oHX": {
+  "cost_usd": 0.0061277,
+  "provider": "OpenAI"
+ },
+ "gen-1796939282-9k5AEEK9NzyP3Oyki105": {
+  "cost_usd": 0.001536,
+  "provider": "OpenAI"
+ },
+ "gen-1796939299-DL1SBAQ7DdewG3kR42Ss": {
+  "cost_usd": 0.013486,
+  "provider": "OpenAI"
+ },
+ "gen-1796939313-nA8nVqP7SY8XibMWppA9": {
+  "cost_usd": 0.0099334,
+  "provider": "OpenAI"
+ },
+ "gen-1796939315-dqZhoCgv6M8gJIhiRgld": {
+  "cost_usd": 0.0018767,
+  "provider": "OpenAI"
+ },
+ "gen-1796939317-W05iwDzpNO8yLFGueren": {
+  "cost_usd": 0.002279,
+  "provider": "OpenAI"
+ },
+ "gen-1796939333-sqphAsGKoNuutyOWYL68": {
+  "cost_usd": 0.001652,
+  "provider": "OpenAI"
+ },
+ "gen-1796939350-VYGp5zxJ2zIMU7yDlfOy": {
+  "cost_usd": 0.0133885,
+  "provider": "OpenAI"
+ },
+ "gen-1796939368-jKu8XTxYsy88MAa98lk5": {
+  "cost_usd": 0.0064177,
+  "provider": "OpenAI"
+ },
+ "gen-1796939372-8NzLbflYEsHZ1gKYErWf": {
+  "cost_usd": 0.0064218,
+  "provider": "OpenAI"
+ },
+ "gen-1796939388-pj8ISXcklqU2r11NFzB3": {
+  "cost_usd": 0.002396,
+  "provider": "OpenAI"
+ },
+ "gen-1796939408-Nx6HH7z1aue5HHU3n45w": {
+  "cost_usd": 0.0130035,
+  "provider": "OpenAI"
+ },
+ "gen-1796939421-lA4hNyZ88d43wQk5T5aE": {
+  "cost_usd": 0.0082924,
+  "provider": "OpenAI"
+ },
+ "gen-1796939438-hxjz0NggYqrEyqsUPftj": {
+  "cost_usd": 0.00234,
+  "provider": "OpenAI"
+ },
+ "gen-1796939455-Z2hJiygB9VncIZUXGkAE": {
+  "cost_usd": 0.012541,
+  "provider": "OpenAI"
+ },
+ "gen-1796939457-d6aXV5phOrPFOLia1UfZ": {
+  "cost_usd": 0.0053681,
+  "provider": "OpenAI"
+ },
+ "gen-1796939473-vTG6RJCUwXpuvSotCCHe": {
+  "cost_usd": 0.013356,
+  "provider": "OpenAI"
+ },
+ "gen-1796939480-aKBGDVLA02uuNpWeh1hf": {
+  "cost_usd": 0.0053963,
+  "provider": "OpenAI"
+ },
+ "gen-1796939490-FeV5CjeDpP2ygCLpNW22": {
+  "cost_usd": 0.003294,
+  "provider": "OpenAI"
+ },
+ "gen-1796939494-6p4aD02EdQlsRxYLIMrr": {
+  "cost_usd": 0.0045394,
+  "provider": "OpenAI"
+ },
+ "gen-1796939498-0aWgEERpA8UlNH2NWk5k": {
+  "cost_usd": 0.0128031,
+  "provider": "OpenAI"
+ },
+ "gen-1796939502-aS6e8vyr3z4eVh2Z3BQT": {
+  "cost_usd": 0.0097052,
+  "provider": "OpenAI"
+ },
+ "gen-1796939508-WL2P0piGysciWfzrdr8a": {
+  "cost_usd": 0.0091468,
+  "provider": "OpenAI"
+ },
+ "gen-1796939513-dvqW4uu2Sa8YlqEpKOw1": {
+  "cost_usd": 0.0096338,
+  "provider": "OpenAI"
+ },
+ "gen-1796939519-5Bjlg9wCTIVPTTlMhKgW": {
+  "cost_usd": 0.0136353,
+  "provider": "OpenAI"
+ },
+ "gen-1796939539-8Kyb1qoI0qu6o9J3dy7i": {
+  "cost_usd": 0.0069484,
+  "provider": "OpenAI"
+ },
+ "gen-1796939546-M7hHNKG1CPzPWixXs7rQ": {
+  "cost_usd": 0.0071647,
+  "provider": "OpenAI"
+ },
+ "gen-1796939568-mDloULxcViCTlnWU5YNx": {
+  "cost_usd": 0.002944,
+  "provider": "OpenAI"
+ },
+ "gen-1796939586-2HV96Joz73CucahDbo4x": {
+  "cost_usd": 0.007436,
+  "provider": "OpenAI"
+ },
+ "gen-1796939617-S6wdILpnizURKn2Kdg6h": {
+  "cost_usd": 0.013661,
+  "provider": "OpenAI"
+ },
+ "gen-1796939629-6IxMCEDiR123bEKzMCRA": {
+  "cost_usd": 0.0081919,
+  "provider": "OpenAI"
+ },
+ "gen-1796939640-2IpHLzDJmJs1g0pRMAQT": {
+  "cost_usd": 0.002322,
+  "provider": "OpenAI"
+ },
+ "gen-1796939658-Z3NGwEPqWTd1JbC2VuRA": {
+  "cost_usd": 0.012506,
+  "provider": "OpenAI"
+ },
+ "gen-1796939659-fVhy1yMdUBFM8I4qgDW8": {
+  "cost_usd": 0.0026362,
+  "provider": "OpenAI"
+ },
+ "gen-1796939661-JK1ECeDjManuwMOA5JQ7": {
+  "cost_usd": 0.0030543,
+  "provider": "OpenAI"
+ },
+ "gen-1796939676-VidKCUw2B3dIoJGio0gt": {
+  "cost_usd": 0.013136,
+  "provider": "OpenAI"
+ },
+ "gen-1796939706-ptbxWghp1T570Gh2G7UP": {
+  "cost_usd": 0.0048129,
+  "provider": "OpenAI"
+ },
+ "gen-1796939716-lXaIYUfzFnGvb1tOs76g": {
+  "cost_usd": 0.0034105,
+  "provider": "OpenAI"
+ },
+ "gen-1796939732-fXlBzbHZwEGsZalpq2QF": {
+  "cost_usd": 0.001916,
+  "provider": "OpenAI"
+ },
+ "gen-1796939749-6jv7xj47NeHhJNUCVsXk": {
+  "cost_usd": 0.0133435,
+  "provider": "OpenAI"
+ },
+ "gen-1796939754-TapsWqXJLlfsAqRhiXXi": {
+  "cost_usd": 0.005605,
+  "provider": "OpenAI"
+ },
+ "gen-1796939769-Gi4U6ZeOZpN9xzQQmvAz": {
+  "cost_usd": 0.003138,
+  "provider": "OpenAI"
+ }
+}
