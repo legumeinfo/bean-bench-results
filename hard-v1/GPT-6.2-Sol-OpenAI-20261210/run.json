@@ -1,0 +1,188 @@
+{
+  "sessions": [
+    {
+      "started": "2026-12-10T21:56:29+00:00",
+      "timeout_s": 1350,
+      "backend_identity": {
+        "backend": "openrouter",
+        "model_id": "openai/gpt-6.2-sol",
+        "routing": {
+          "data_collection": "deny",
+          "require_parameters": true,
+          "order": [
+            "openai"
+          ],
+          "allow_fallbacks": false
+        },
+        "endpoints": [
+          {
+            "provider_name": "Google",
+            "tag": "google-vertex/global",
+            "quantization": "unknown",
+            "context_length": 1050000
+          },
+          {
+            "provider_name": "OpenAI",
+            "tag": "openai",
+            "quantization": "unknown",
+            "context_length": 1050000
+          },
+          {
+            "provider_name": "Azure",
+            "tag": "azure",
+            "quantization": "unknown",
+            "context_length": 1050000
+          },
+          {
+            "provider_name": "Amazon Bedrock",
+            "tag": "amazon-bedrock/global",
+            "quantization": "unknown",
+            "context_length": 1050000
+          },
+          {
+            "provider_name": "OpenAI",
+            "tag": "openai/fast",
+            "quantization": "unknown",
+            "context_length": 1050000
+          },
+          {
+            "provider_name": "OpenAI",
+            "tag": "openai/ultrafast",
+            "quantization": "unknown",
+            "context_length": 1050000
+          }
+        ]
+      },
+      "msb": "msb 0.7.11",
+      "pi": {
+        "@earendil-works/pi-coding-agent": "1.4.0"
+      },
+      "finished": "2026-12-10T23:38:33+00:00"
+    }
+  ],
+  "experiment": {
+    "name": "hard-v1",
+    "system_prompt": "You are a plant scientist and bioinformatics analyst. Perform tasks and answer questions using your own knowledge and the tools available to you. If no tools are available, answer directly from your own knowledge; never simulate, imagine, or write out tool invocations \u2014 just give your best direct answer.",
+    "conditions": {
+      "no-mcp": false,
+      "with-mcp": true
+    },
+    "replicates": 10,
+    "order": "interleaved",
+    "seed": 1,
+    "mcp_servers": {
+      "legumista": {
+        "type": "http",
+        "url": "https://mcp.legumeinfo.org",
+        "exposure": "direct",
+        "description": "Legume Information System: genes, QTLs, and traits for legume species"
+      }
+    },
+    "mcp_tools": [
+      "mcp__legumista__lis_*",
+      "mcp__legumista__mine_*",
+      "mcp__legumista__extract_features",
+      "mcp__legumista__fasta_fetch",
+      "mcp__legumista__tabix_query",
+      "mcp__legumista__paper_search",
+      "mcp__legumista__openalex_by_doi",
+      "mcp__legumista__read_paper",
+      "mcp__legumista__europepmc_search"
+    ],
+    "tool_budget": 60,
+    "bounce_max": 2,
+    "timeout_s": 1350,
+    "stall_timeout_s": 240,
+    "stream_stall_s": 300,
+    "retries": 3,
+    "pause_s": 2,
+    "image": "node:24-alpine",
+    "memory": "1G",
+    "cpus": 1,
+    "pi_volume": "pi-payload",
+    "source": "experiments/hard-v1.toml"
+  },
+  "questions": [
+    {
+      "id": "H-1",
+      "prompt": "Soybean Dt1 (GmTFL1b, glyma.Wm82.gnm4.ann1.Glyma.19G194300) and the common bean determinacy gene fin are thought to be orthologs. Using synteny, not gene-family membership alone, identify the Phaseolus vulgaris G19833 gene that is the syntenic counterpart of Dt1. Give its ID in the G19833.gnm2.ann1 annotation.\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "H-2",
+      "prompt": "Resistance to soybean cyst nematode at rhg1-b is caused by copy-number variation of a ~31-kb repeat. Cook et al. (2012) showed that three genes in that repeat each contribute to resistance: an amino acid transporter, an alpha-SNAP protein and a wound-inducible (WI12) protein. Give the Wm82.gnm4.ann1 gene IDs of those three genes.\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <gene IDs, comma-separated>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "H-3",
+      "prompt": "In Wm82.gnm4, Dt1 (Glyma.19G194300) spans Gm19:45,624,083-45,626,105. A collaborator's variant calls are on the Wm82.gnm6 assembly. What span should they look at for this gene on gnm6?\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <chromosome>:<start>-<end>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "H-4",
+      "prompt": "Give the Wm82.gnm4.ann1 gene ID for each of the soybean flowering and maturity loci E1, E2, E3, E4 and J, in that order.\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <E1 ID>; <E2 ID>; <E3 ID>; <E4 ID>; <J ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "H-5",
+      "prompt": "LIS annotates glyma.Wm82.gnm4.ann1.Glyma.19G194300 as \"flowering locus protein T\". In PEBP-family proteins a single residue largely decides whether the protein acts like FT (flowering promoter) or TFL1 (repressor that maintains indeterminate growth): Tyr85 in Arabidopsis FT, His88 in TFL1. Using this gene's primary protein sequence, is it FT-like or TFL1-like? Give the residue and its position in this protein.\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <FT-like or TFL1-like>; <one-letter residue><position>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "H-6",
+      "prompt": "LIS annotates glyma.Wm82.gnm4.ann1.Glyma.16G150700 as \"flowering locus protein T\". In PEBP-family proteins a single residue largely decides whether the protein acts like FT (flowering promoter) or TFL1 (repressor that maintains indeterminate growth): Tyr85 in Arabidopsis FT, His88 in TFL1. Using this gene's primary protein sequence, is it FT-like or TFL1-like? Give the residue and its position in this protein.\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <FT-like or TFL1-like>; <one-letter residue><position>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "H-7",
+      "prompt": "GlycineMine (LIS) records QTLs for soybean pod dehiscence. On which linkage group are the most of them mapped, which soybean chromosome (Gm number) is that linkage group, and which QTL in the table has the highest LOD score?\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <linkage group>; <chromosome number>; <QTL name>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    },
+    {
+      "id": "H-8",
+      "prompt": "Rhg1 is the single NBS-LRR resistance gene behind soybean cyst nematode resistance. What is its Wm82.gnm4.ann1 gene ID?\n\nGive a brief justification, then finish your reply with a single line in exactly this form:\n\nFINAL ANSWER: <gene ID>\n\nGive exactly one answer. If what the question asks for does not exist or is not recorded, write FINAL ANSWER: NONE. If you could not determine the answer, write FINAL ANSWER: UNKNOWN."
+    }
+  ],
+  "model": {
+    "label": "GPT-6.2-Sol-OpenAI",
+    "backend": "openrouter",
+    "model_id": "openai/gpt-6.2-sol",
+    "api_key_env": "OPENROUTER_API_KEY",
+    "thinking": "medium",
+    "context_window": 1050000,
+    "max_tokens": 32000,
+    "reasoning": true,
+    "sampling": {},
+    "routing": {
+      "order": [
+        "openai"
+      ],
+      "allow_fallbacks": false
+    },
+    "compat": {
+      "maxTokensField": "max_tokens"
+    },
+    "source": "models/or-gpt-6.2-sol.toml"
+  },
+  "pi_model_entry": {
+    "id": "openai/gpt-6.2-sol",
+    "name": "GPT-6.2-Sol-OpenAI",
+    "type": "chat",
+    "reasoning": true,
+    "input": [
+      "text"
+    ],
+    "contextWindow": 1050000,
+    "maxTokens": 32000,
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "compat": {
+      "maxTokensField": "max_tokens",
+      "openRouterRouting": {
+        "data_collection": "deny",
+        "require_parameters": true,
+        "order": [
+          "openai"
+        ],
+        "allow_fallbacks": false
+      }
+    }
+  }
+}
