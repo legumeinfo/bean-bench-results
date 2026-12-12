@@ -1,0 +1,1358 @@
+{
+ "gen-1796957162-EqHDLEBqOXdhq1eV1rY4": {
+  "cost_usd": 0.094568,
+  "provider": "Anthropic"
+ },
+ "gen-1796957168-fOqwhMtJwUu8YU6unmkb": {
+  "cost_usd": 0.122736,
+  "provider": "Anthropic"
+ },
+ "gen-1796957175-mHRgHrfGmAmeySjYPrcS": {
+  "cost_usd": 0.138424,
+  "provider": "Anthropic"
+ },
+ "gen-1796957180-9KdhO6j456rEWokqRRQO": {
+  "cost_usd": 0.15212,
+  "provider": "Anthropic"
+ },
+ "gen-1796957186-z1U8et1N90Jtw63srlLz": {
+  "cost_usd": 0.164456,
+  "provider": "Anthropic"
+ },
+ "gen-1796957192-AAd2mIgnThSywxjQGp2s": {
+  "cost_usd": 0.184296,
+  "provider": "Anthropic"
+ },
+ "gen-1796957201-YLVX31L6bH6Y5FjkCdRp": {
+  "cost_usd": 0.229024,
+  "provider": "Anthropic"
+ },
+ "gen-1796957225-zKMwWZgVECp9HigEzZAS": {
+  "cost_usd": 0.035624,
+  "provider": "Anthropic"
+ },
+ "gen-1796957248-r2LdclP2NEWUyeIDbvMx": {
+  "cost_usd": 0.091472,
+  "provider": "Anthropic"
+ },
+ "gen-1796957254-4d8bVVaaAJ8qPp8sIW4E": {
+  "cost_usd": 0.096232,
+  "provider": "Anthropic"
+ },
+ "gen-1796957263-23qwapYQo9obnNSViL7h": {
+  "cost_usd": 0.10552,
+  "provider": "Anthropic"
+ },
+ "gen-1796957272-6TG217cPWlfG4hAc9HdQ": {
+  "cost_usd": 0.148,
+  "provider": "Anthropic"
+ },
+ "gen-1796957296-b62vHEecB1YzccFrFTCW": {
+  "cost_usd": 0.027488,
+  "provider": "Anthropic"
+ },
+ "gen-1796957316-9tqc7yzpVLRyk7A95uKU": {
+  "cost_usd": 0.049152,
+  "provider": "Anthropic"
+ },
+ "gen-1796957343-AW41bXjzfWVpc82t3jN3": {
+  "cost_usd": 0.089056,
+  "provider": "Anthropic"
+ },
+ "gen-1796957351-DHA0Ertr3RwP3L0rtls8": {
+  "cost_usd": 0.138984,
+  "provider": "Anthropic"
+ },
+ "gen-1796957356-wTEHOxHIRHjg8ibEV78D": {
+  "cost_usd": 0.202168,
+  "provider": "Anthropic"
+ },
+ "gen-1796957382-zwPKjciyJfEmwaUAo5f9": {
+  "cost_usd": 0.102176,
+  "provider": "Anthropic"
+ },
+ "gen-1796957398-aCJShEHg1KKkFHVjcHCp": {
+  "cost_usd": 0.149,
+  "provider": "Anthropic"
+ },
+ "gen-1796957405-B7ieHE0t9bfNMHri7u08": {
+  "cost_usd": 0.207808,
+  "provider": "Anthropic"
+ },
+ "gen-1796957428-KIIfLByeKZZQa0ZhR77e": {
+  "cost_usd": 0.057232,
+  "provider": "Anthropic"
+ },
+ "gen-1796957454-sjtmCnebeKo3CPdY9oBI": {
+  "cost_usd": 0.075,
+  "provider": "Anthropic"
+ },
+ "gen-1796957489-SEoQNGByU81azVdNcqo4": {
+  "cost_usd": 0.090184,
+  "provider": "Anthropic"
+ },
+ "gen-1796957495-jJ7saaVKYwXo2rc3cjkA": {
+  "cost_usd": 0.161664,
+  "provider": "Anthropic"
+ },
+ "gen-1796957524-UAysr7k39JuRzQPh9R0s": {
+  "cost_usd": 0.06352,
+  "provider": "Anthropic"
+ },
+ "gen-1796957555-UN9uZb2ORmHkBopmbfFG": {
+  "cost_usd": 0.089744,
+  "provider": "Anthropic"
+ },
+ "gen-1796957561-umxschIM5DHbOVZ3UuMA": {
+  "cost_usd": 0.140984,
+  "provider": "Anthropic"
+ },
+ "gen-1796957585-3gaSINnONDn9mk9NkRBo": {
+  "cost_usd": 0.177864,
+  "provider": "Anthropic"
+ },
+ "gen-1796957657-qgPQHYPrWowtVI6G4A3j": {
+  "cost_usd": 0.088608,
+  "provider": "Anthropic"
+ },
+ "gen-1796957661-VXX3isgHjwQvO0z2l2SY": {
+  "cost_usd": 0.125344,
+  "provider": "Anthropic"
+ },
+ "gen-1796957681-1037kbr6b3uN66vIgmNY": {
+  "cost_usd": 0.04328,
+  "provider": "Anthropic"
+ },
+ "gen-1796957706-M97EVYile1rjfc3EIfGF": {
+  "cost_usd": 0.099064,
+  "provider": "Anthropic"
+ },
+ "gen-1796957722-a98jHavQ2Zd1MjSVXnOT": {
+  "cost_usd": 0.134432,
+  "provider": "Anthropic"
+ },
+ "gen-1796957746-6ABws1kpGnjDN5UGGCLI": {
+  "cost_usd": 0.094608,
+  "provider": "Anthropic"
+ },
+ "gen-1796957753-UdBJgl7PwEE5VEpoAa7Z": {
+  "cost_usd": 0.123976,
+  "provider": "Anthropic"
+ },
+ "gen-1796957760-3ZqTFoxlTbxJgvCH25Ax": {
+  "cost_usd": 0.145032,
+  "provider": "Anthropic"
+ },
+ "gen-1796957766-LYCcIb3nR3qndAq1rhjI": {
+  "cost_usd": 0.149784,
+  "provider": "Anthropic"
+ },
+ "gen-1796957770-n2srKo02uR9mshm7EXFc": {
+  "cost_usd": 0.157488,
+  "provider": "Anthropic"
+ },
+ "gen-1796957775-MATgvbLylpKAJwxNp01Q": {
+  "cost_usd": 0.181208,
+  "provider": "Anthropic"
+ },
+ "gen-1796957784-y9RtwSqeyVRntXZiuG94": {
+  "cost_usd": 0.211464,
+  "provider": "Anthropic"
+ },
+ "gen-1796957809-jmyoV1PREsWZOVKTrHDJ": {
+  "cost_usd": 0.036264,
+  "provider": "Anthropic"
+ },
+ "gen-1796957832-fwBP2V92QSiqiT8wjfJm": {
+  "cost_usd": 0.094192,
+  "provider": "Anthropic"
+ },
+ "gen-1796957843-6nDuUkeTPuEiApeHsIUA": {
+  "cost_usd": 0.111768,
+  "provider": "Anthropic"
+ },
+ "gen-1796957850-zipr23MkQfWDikacgk7n": {
+  "cost_usd": 0.115936,
+  "provider": "Anthropic"
+ },
+ "gen-1796957855-VwBW0bA0MqpPbQHhHttH": {
+  "cost_usd": 0.136088,
+  "provider": "Anthropic"
+ },
+ "gen-1796957862-xtbUgIvDaThYOvvbcAPn": {
+  "cost_usd": 0.174336,
+  "provider": "Anthropic"
+ },
+ "gen-1796957884-0BDtB1DIOEkO7oxnTyrF": {
+  "cost_usd": 0.035408,
+  "provider": "Anthropic"
+ },
+ "gen-1796957907-i1mT3hm9HdV28kBXpr2I": {
+  "cost_usd": 0.043792,
+  "provider": "Anthropic"
+ },
+ "gen-1796957933-7HYWy9Xw7xM2G5nTDA9J": {
+  "cost_usd": 0.089056,
+  "provider": "Anthropic"
+ },
+ "gen-1796957941-pxbGgVc047fZETLLnVoI": {
+  "cost_usd": 0.138984,
+  "provider": "Anthropic"
+ },
+ "gen-1796957947-2O9A41S0IsNhrP3odGSo": {
+  "cost_usd": 0.196408,
+  "provider": "Anthropic"
+ },
+ "gen-1796957970-K0BVmsZiOuKDeglGayQZ": {
+  "cost_usd": 0.102656,
+  "provider": "Anthropic"
+ },
+ "gen-1796957988-3qH411yhXSu0eJH16z4j": {
+  "cost_usd": 0.14752,
+  "provider": "Anthropic"
+ },
+ "gen-1796957994-NBqtCHFszWOyC9Dsekzy": {
+  "cost_usd": 0.187024,
+  "provider": "Anthropic"
+ },
+ "gen-1796958018-PXjWTRpj9jRKvQelBpTT": {
+  "cost_usd": 0.046352,
+  "provider": "Anthropic"
+ },
+ "gen-1796958042-VFHezG5MQShnHrNWBgfv": {
+  "cost_usd": 0.07936,
+  "provider": "Anthropic"
+ },
+ "gen-1796958078-BCR3hPzerT4dBwnBZX3j": {
+  "cost_usd": 0.089784,
+  "provider": "Anthropic"
+ },
+ "gen-1796958084-M7rbbl8I5ZV0UR0hQDAw": {
+  "cost_usd": 0.151064,
+  "provider": "Anthropic"
+ },
+ "gen-1796958111-ISFTE37Y4gKABkN1xKxY": {
+  "cost_usd": 0.07712,
+  "provider": "Anthropic"
+ },
+ "gen-1796958145-jluWFjwacGnB81BcsJ7y": {
+  "cost_usd": 0.090784,
+  "provider": "Anthropic"
+ },
+ "gen-1796958152-WKqdFmJQfqh2hgbwMctH": {
+  "cost_usd": 0.156824,
+  "provider": "Anthropic"
+ },
+ "gen-1796958182-sFtlCodVZ44NUEOaw3Vl": {
+  "cost_usd": 0.084168,
+  "provider": "Anthropic"
+ },
+ "gen-1796958184-6Zg6koEqIRLNIwMbRv7n": {
+  "cost_usd": 0.120576,
+  "provider": "Anthropic"
+ },
+ "gen-1796958205-011UODYs5G58p7Tx8To9": {
+  "cost_usd": 0.147744,
+  "provider": "Anthropic"
+ },
+ "gen-1796958257-T3QqVPGmAXhApMTe7D2j": {
+  "cost_usd": 0.03616,
+  "provider": "Anthropic"
+ },
+ "gen-1796958283-t4GOiwHSnYAAvk0HjC0H": {
+  "cost_usd": 0.099344,
+  "provider": "Anthropic"
+ },
+ "gen-1796958292-tl9nbPAKGcw7UdK6BmII": {
+  "cost_usd": 0.140024,
+  "provider": "Anthropic"
+ },
+ "gen-1796958318-hgU34nx0e6ZdkUqjsSiK": {
+  "cost_usd": 0.028624,
+  "provider": "Anthropic"
+ },
+ "gen-1796958341-OckT2FRURqjWW2E40hxk": {
+  "cost_usd": 0.094568,
+  "provider": "Anthropic"
+ },
+ "gen-1796958348-SYzBw4gytynxyL79MZQN": {
+  "cost_usd": 0.118056,
+  "provider": "Anthropic"
+ },
+ "gen-1796958353-OHHEmyt6MAVbrnz3b56d": {
+  "cost_usd": 0.131408,
+  "provider": "Anthropic"
+ },
+ "gen-1796958360-Wlp1o40RKqkNPZ0ookj7": {
+  "cost_usd": 0.180256,
+  "provider": "Anthropic"
+ },
+ "gen-1796958365-baY2CviuLbH2qgWTdSOz": {
+  "cost_usd": 0.217752,
+  "provider": "Anthropic"
+ },
+ "gen-1796958394-fXSrqH2PVTZxfUVpx5BH": {
+  "cost_usd": 0.101272,
+  "provider": "Anthropic"
+ },
+ "gen-1796958411-N2b7U91IcOW4HwmOX5zw": {
+  "cost_usd": 0.12972,
+  "provider": "Anthropic"
+ },
+ "gen-1796958418-ajkHBhM886a76kSalOpN": {
+  "cost_usd": 0.14568,
+  "provider": "Anthropic"
+ },
+ "gen-1796958426-9A8HY0TQ2hk2zcyNJJM3": {
+  "cost_usd": 0.164376,
+  "provider": "Anthropic"
+ },
+ "gen-1796958448-wCCaZjWXU4Dzi1Yogtei": {
+  "cost_usd": 0.031608,
+  "provider": "Anthropic"
+ },
+ "gen-1796958469-OBoi3AGSXLKBmNCXFerV": {
+  "cost_usd": 0.091216,
+  "provider": "Anthropic"
+ },
+ "gen-1796958478-F87Tag8iid4dwx2zfeQf": {
+  "cost_usd": 0.141576,
+  "provider": "Anthropic"
+ },
+ "gen-1796958484-zyS0Ai82JIzmnQkSFaTO": {
+  "cost_usd": 0.19456,
+  "provider": "Anthropic"
+ },
+ "gen-1796958495-fdh5zYJXgSfgVn5kuHCI": {
+  "cost_usd": 0.212784,
+  "provider": "Anthropic"
+ },
+ "gen-1796958529-gw7aAlrKOeSNLNzeZ7Zu": {
+  "cost_usd": 0.038832,
+  "provider": "Anthropic"
+ },
+ "gen-1796958553-gWKHLKHYUHyMqmIj7hET": {
+  "cost_usd": 0.056192,
+  "provider": "Anthropic"
+ },
+ "gen-1796958580-5lfXLPgykfJGMaKkI8SS": {
+  "cost_usd": 0.104216,
+  "provider": "Anthropic"
+ },
+ "gen-1796958600-qlb2gz3Xs0OcRjpmi7W8": {
+  "cost_usd": 0.14808,
+  "provider": "Anthropic"
+ },
+ "gen-1796958606-GGTrN72VR3eb0zcaZYJb": {
+  "cost_usd": 0.186784,
+  "provider": "Anthropic"
+ },
+ "gen-1796958631-F2CFNb2vvQMYGZkYr9Fj": {
+  "cost_usd": 0.089784,
+  "provider": "Anthropic"
+ },
+ "gen-1796958638-FIbvuOSJ6NYVhXsPtPmI": {
+  "cost_usd": 0.155224,
+  "provider": "Anthropic"
+ },
+ "gen-1796958665-a4dQk6DWpY73cJzKkY44": {
+  "cost_usd": 0.10084,
+  "provider": "Anthropic"
+ },
+ "gen-1796958704-svmPIQyhqpCeQlXHqEdh": {
+  "cost_usd": 0.086344,
+  "provider": "Anthropic"
+ },
+ "gen-1796958709-tVTxrQV56zWmi8Pra5As": {
+  "cost_usd": 0.104544,
+  "provider": "Anthropic"
+ },
+ "gen-1796958713-je5a6QIpxPzlkeaiTj7W": {
+  "cost_usd": 0.152432,
+  "provider": "Anthropic"
+ },
+ "gen-1796958742-nFgkZvlMIwvmitz7Fyh4": {
+  "cost_usd": 0.05576,
+  "provider": "Anthropic"
+ },
+ "gen-1796958771-aWpMcNhhtpwhN8wRei2W": {
+  "cost_usd": 0.084168,
+  "provider": "Anthropic"
+ },
+ "gen-1796958773-STwl9zMBvg6bw9TANQXL": {
+  "cost_usd": 0.122336,
+  "provider": "Anthropic"
+ },
+ "gen-1796958794-ffHlSYly38cS2ewGRUMe": {
+  "cost_usd": 0.182384,
+  "provider": "Anthropic"
+ },
+ "gen-1796958859-I2cH3mHQTPZ08EgAsJKI": {
+  "cost_usd": 0.099384,
+  "provider": "Anthropic"
+ },
+ "gen-1796958871-HO3XIo2Wb3DmEMZqvR0i": {
+  "cost_usd": 0.121808,
+  "provider": "Anthropic"
+ },
+ "gen-1796958880-OgJCoHg85jcYngbe7WXO": {
+  "cost_usd": 0.141488,
+  "provider": "Anthropic"
+ },
+ "gen-1796958905-Be5ASLAUyfWbS7CWGH7X": {
+  "cost_usd": 0.04224,
+  "provider": "Anthropic"
+ },
+ "gen-1796958929-cgf1loHdSuMsioTskdI3": {
+  "cost_usd": 0.030224,
+  "provider": "Anthropic"
+ },
+ "gen-1796958952-NGvVRPasnZ2d0YM4Mv7L": {
+  "cost_usd": 0.094568,
+  "provider": "Anthropic"
+ },
+ "gen-1796958959-ksIN6pu5ttejhb68hwaG": {
+  "cost_usd": 0.123416,
+  "provider": "Anthropic"
+ },
+ "gen-1796958967-T59xefu7ZPfSOwPAE7Ny": {
+  "cost_usd": 0.152992,
+  "provider": "Anthropic"
+ },
+ "gen-1796958975-k4JYJnMEJMoCIVSJ4rSC": {
+  "cost_usd": 0.183488,
+  "provider": "Anthropic"
+ },
+ "gen-1796958981-fXRVYECYnBY3hPnC2isD": {
+  "cost_usd": 0.1914,
+  "provider": "Anthropic"
+ },
+ "gen-1796958987-gdfDHd0HK9Edy9wPme9N": {
+  "cost_usd": 0.200952,
+  "provider": "Anthropic"
+ },
+ "gen-1796958993-np3ZfspFDBJIhsDvp8vn": {
+  "cost_usd": 0.232496,
+  "provider": "Anthropic"
+ },
+ "gen-1796959020-rmS46B3J8voGgq2lEoyo": {
+  "cost_usd": 0.102912,
+  "provider": "Anthropic"
+ },
+ "gen-1796959037-M5YLJjZ1VPhMZffDEwnS": {
+  "cost_usd": 0.122904,
+  "provider": "Anthropic"
+ },
+ "gen-1796959044-Au6UWI7w2YpOcuJV5Pmt": {
+  "cost_usd": 0.155712,
+  "provider": "Anthropic"
+ },
+ "gen-1796959064-PElFTaeRxj2Faqv4HuIZ": {
+  "cost_usd": 0.031848,
+  "provider": "Anthropic"
+ },
+ "gen-1796959118-gNA3ErzeYrXyGg5DJyTZ": {
+  "cost_usd": 0.034592,
+  "provider": "Anthropic"
+ },
+ "gen-1796959144-OujR49yulMR1uTb0f8lS": {
+  "cost_usd": 0.089336,
+  "provider": "Anthropic"
+ },
+ "gen-1796959152-oDptAE7EhD6GggeVsryT": {
+  "cost_usd": 0.11488,
+  "provider": "Anthropic"
+ },
+ "gen-1796959157-l33YdrEFPsVSGXp06K1i": {
+  "cost_usd": 0.177584,
+  "provider": "Anthropic"
+ },
+ "gen-1796959184-4J4EPfUD2x0kLpXrGf9h": {
+  "cost_usd": 0.102176,
+  "provider": "Anthropic"
+ },
+ "gen-1796959201-tbTjlQOiDBIDOkCTpZCc": {
+  "cost_usd": 0.14776,
+  "provider": "Anthropic"
+ },
+ "gen-1796959207-vlVYet0YLwKGmKryVTlI": {
+  "cost_usd": 0.175944,
+  "provider": "Anthropic"
+ },
+ "gen-1796959230-to6WF5Q8YgraLD0OFeTJ": {
+  "cost_usd": 0.048232,
+  "provider": "Anthropic"
+ },
+ "gen-1796959286-V7mEd27VRhQlEImjZAxU": {
+  "cost_usd": 0.089784,
+  "provider": "Anthropic"
+ },
+ "gen-1796959292-jo1bhSVxpb1gP0ape7ix": {
+  "cost_usd": 0.168904,
+  "provider": "Anthropic"
+ },
+ "gen-1796959333-qlMmWmdvFtCbuNGntdDT": {
+  "cost_usd": 0.07416,
+  "provider": "Anthropic"
+ },
+ "gen-1796959365-dJJLIQPYMfjUhIdxdOPC": {
+  "cost_usd": 0.06836,
+  "provider": "Anthropic"
+ },
+ "gen-1796959397-Y0vzwproyj3H5Gq4F5zy": {
+  "cost_usd": 0.091224,
+  "provider": "Anthropic"
+ },
+ "gen-1796959403-Pi0vaM0Zpc8muATH1KjN": {
+  "cost_usd": 0.147256,
+  "provider": "Anthropic"
+ },
+ "gen-1796959430-wqEKsBIrq0RL34xw3UCM": {
+  "cost_usd": 0.107624,
+  "provider": "Anthropic"
+ },
+ "gen-1796959473-QfuJ0BoWQcrLgozHbUZ3": {
+  "cost_usd": 0.084168,
+  "provider": "Anthropic"
+ },
+ "gen-1796959476-dRdKNpDAlp8EwGEkEss6": {
+  "cost_usd": 0.120576,
+  "provider": "Anthropic"
+ },
+ "gen-1796959495-Ce1sqAcWhDWKvjihXwm6": {
+  "cost_usd": 0.091784,
+  "provider": "Anthropic"
+ },
+ "gen-1796959506-DT6kLPaex8ywvFV53xxv": {
+  "cost_usd": 0.112496,
+  "provider": "Anthropic"
+ },
+ "gen-1796959519-0KshPHOGRmYkIgeliivJ": {
+  "cost_usd": 0.131768,
+  "provider": "Anthropic"
+ },
+ "gen-1796959552-irZxJYSkXjH29vARt1ad": {
+  "cost_usd": 0.03816,
+  "provider": "Anthropic"
+ },
+ "gen-1796959584-8bjLS35cJUsfDXvpfQ9m": {
+  "cost_usd": 0.029384,
+  "provider": "Anthropic"
+ },
+ "gen-1796959607-2zOH2scxnVvcbQQHGqrj": {
+  "cost_usd": 0.093328,
+  "provider": "Anthropic"
+ },
+ "gen-1796959614-w7T9oMY8puEvQjzBNU3E": {
+  "cost_usd": 0.12144,
+  "provider": "Anthropic"
+ },
+ "gen-1796959619-ysZ0eAz6kExENpUnhEV8": {
+  "cost_usd": 0.125056,
+  "provider": "Anthropic"
+ },
+ "gen-1796959625-Dj4YH3L6S1QxAr3iZ0tO": {
+  "cost_usd": 0.15428,
+  "provider": "Anthropic"
+ },
+ "gen-1796959631-JkX76d79bLm22K8mgAUO": {
+  "cost_usd": 0.158752,
+  "provider": "Anthropic"
+ },
+ "gen-1796959636-R9qyAeo1tlwsYObtmMkl": {
+  "cost_usd": 0.166616,
+  "provider": "Anthropic"
+ },
+ "gen-1796959642-XNIlV9AHP8gfsyZndR86": {
+  "cost_usd": 0.185112,
+  "provider": "Anthropic"
+ },
+ "gen-1796959650-iHeXlBphuV1jrL4i0ZVP": {
+  "cost_usd": 0.222848,
+  "provider": "Anthropic"
+ },
+ "gen-1796959677-165mlBxTygBOoGgZDs1L": {
+  "cost_usd": 0.090952,
+  "provider": "Anthropic"
+ },
+ "gen-1796959683-myMXnls9OznpuZN7mivT": {
+  "cost_usd": 0.098912,
+  "provider": "Anthropic"
+ },
+ "gen-1796959690-0TEu2BJvj9u3I3JHx3hV": {
+  "cost_usd": 0.108472,
+  "provider": "Anthropic"
+ },
+ "gen-1796959699-m7fWtOTHyYQ9q9hv6r2R": {
+  "cost_usd": 0.148512,
+  "provider": "Anthropic"
+ },
+ "gen-1796959723-6QhnQqTNJ6fqXN6kVcF7": {
+  "cost_usd": 0.030568,
+  "provider": "Anthropic"
+ },
+ "gen-1796959746-N2yyolXxd6wBhCsh1kJ4": {
+  "cost_usd": 0.089616,
+  "provider": "Anthropic"
+ },
+ "gen-1796959753-26sndTuqx4LPtFHbcOho": {
+  "cost_usd": 0.11488,
+  "provider": "Anthropic"
+ },
+ "gen-1796959759-2NuoQ2eVc2IPtTYPAMJ1": {
+  "cost_usd": 0.172304,
+  "provider": "Anthropic"
+ },
+ "gen-1796959792-ozhAng01wYkGx6T8GpLw": {
+  "cost_usd": 0.042552,
+  "provider": "Anthropic"
+ },
+ "gen-1796959818-c6BdRdzeKwyxF9ZD5BCE": {
+  "cost_usd": 0.058992,
+  "provider": "Anthropic"
+ },
+ "gen-1796959848-M4NQQh0W26W0Kf4PrVRx": {
+  "cost_usd": 0.103336,
+  "provider": "Anthropic"
+ },
+ "gen-1796959864-GoqxzPFYAzSeUbRf3hMA": {
+  "cost_usd": 0.14752,
+  "provider": "Anthropic"
+ },
+ "gen-1796959870-HEfafawTP27q5iKrIROa": {
+  "cost_usd": 0.197088,
+  "provider": "Anthropic"
+ },
+ "gen-1796959903-w2PeJcHdjEh17wzhmWH9": {
+  "cost_usd": 0.08736,
+  "provider": "Anthropic"
+ },
+ "gen-1796959951-vBLWbU4qSltkEhLvXf8h": {
+  "cost_usd": 0.089784,
+  "provider": "Anthropic"
+ },
+ "gen-1796959957-hdoPb9oGximhyAMYCCbE": {
+  "cost_usd": 0.156904,
+  "provider": "Anthropic"
+ },
+ "gen-1796959987-G7QIIh7RT2AkjSvsFqus": {
+  "cost_usd": 0.086584,
+  "provider": "Anthropic"
+ },
+ "gen-1796959993-ZHDnjawfNDwJm7gPQ3tH": {
+  "cost_usd": 0.104544,
+  "provider": "Anthropic"
+ },
+ "gen-1796959998-gebw5Wv1XCPcA5KLrXCr": {
+  "cost_usd": 0.152312,
+  "provider": "Anthropic"
+ },
+ "gen-1796960025-r88sUhHOSQRsmG24qLKG": {
+  "cost_usd": 0.08404,
+  "provider": "Anthropic"
+ },
+ "gen-1796960067-o0QzA7LM6GwWL4esn6M5": {
+  "cost_usd": 0.127464,
+  "provider": "Anthropic"
+ },
+ "gen-1796960125-Hfm64c4g6vb8mFn5LkwK": {
+  "cost_usd": 0.088608,
+  "provider": "Anthropic"
+ },
+ "gen-1796960128-EQnm9OYGPQy8zjdJJyD8": {
+  "cost_usd": 0.125824,
+  "provider": "Anthropic"
+ },
+ "gen-1796960180-VhxIT7hEGlpdAMigEhvI": {
+  "cost_usd": 0.096664,
+  "provider": "Anthropic"
+ },
+ "gen-1796960191-qlwrjs11OlJgtZW5Hglc": {
+  "cost_usd": 0.109776,
+  "provider": "Anthropic"
+ },
+ "gen-1796960199-u9XNyjwogocwmL57ibSb": {
+  "cost_usd": 0.141952,
+  "provider": "Anthropic"
+ },
+ "gen-1796960226-2mgZdsQfvr10MFkb0m5F": {
+  "cost_usd": 0.03628,
+  "provider": "Anthropic"
+ },
+ "gen-1796960279-9Pn4k6c9rm0Y5Yyb5kvB": {
+  "cost_usd": 0.094408,
+  "provider": "Anthropic"
+ },
+ "gen-1796960286-VXZA14ebfTHSA9uNrkNP": {
+  "cost_usd": 0.126456,
+  "provider": "Anthropic"
+ },
+ "gen-1796960294-7jass5belc3zyTRDSykg": {
+  "cost_usd": 0.130896,
+  "provider": "Anthropic"
+ },
+ "gen-1796960300-vin4oLqlcWe63gZdoh0j": {
+  "cost_usd": 0.151256,
+  "provider": "Anthropic"
+ },
+ "gen-1796960305-xhrLgQTPLkLEn16sxgnZ": {
+  "cost_usd": 0.263208,
+  "provider": "Anthropic"
+ },
+ "gen-1796960313-vzzNfPjDeyxq7nGJHGe8": {
+  "cost_usd": 0.28012,
+  "provider": "Anthropic"
+ },
+ "gen-1796960319-kFHiAC1g85dmIQOTiRoM": {
+  "cost_usd": 0.281672,
+  "provider": "Anthropic"
+ },
+ "gen-1796960325-i5ldMeRMiyjmv1P1LzLc": {
+  "cost_usd": 0.321768,
+  "provider": "Anthropic"
+ },
+ "gen-1796960350-eOZlVwvGCKOGfAq0DO3m": {
+  "cost_usd": 0.029984,
+  "provider": "Anthropic"
+ },
+ "gen-1796960381-2YZLbRNbYgCWfdjJletj": {
+  "cost_usd": 0.031368,
+  "provider": "Anthropic"
+ },
+ "gen-1796960404-22BeSK1lkvKftp7bj5Az": {
+  "cost_usd": 0.094712,
+  "provider": "Anthropic"
+ },
+ "gen-1796960413-uMx2rVnlfNPYb3gQ8msg": {
+  "cost_usd": 0.110504,
+  "provider": "Anthropic"
+ },
+ "gen-1796960421-Ef5qHdRaAkPxVJIu52To": {
+  "cost_usd": 0.121064,
+  "provider": "Anthropic"
+ },
+ "gen-1796960429-2ByRqD0rND2tbpRBK54u": {
+  "cost_usd": 0.160176,
+  "provider": "Anthropic"
+ },
+ "gen-1796960453-kljjB2eI0m8Fffj9wn4f": {
+  "cost_usd": 0.089336,
+  "provider": "Anthropic"
+ },
+ "gen-1796960460-zXErTcqCKgqF3DTvFkEs": {
+  "cost_usd": 0.11488,
+  "provider": "Anthropic"
+ },
+ "gen-1796960465-wWTyLhGXEQX0Klp2qnyI": {
+  "cost_usd": 0.174944,
+  "provider": "Anthropic"
+ },
+ "gen-1796960519-bZyQtMvyI0ysxg8vGcIH": {
+  "cost_usd": 0.038272,
+  "provider": "Anthropic"
+ },
+ "gen-1796960573-m9oSc60veRI7IZk6geeU": {
+  "cost_usd": 0.051072,
+  "provider": "Anthropic"
+ },
+ "gen-1796960631-C660WB68zP6jU9qBbx9u": {
+  "cost_usd": 0.102536,
+  "provider": "Anthropic"
+ },
+ "gen-1796960648-NtYYruhBDD4XuDCn597l": {
+  "cost_usd": 0.14764,
+  "provider": "Anthropic"
+ },
+ "gen-1796960654-j5I0K39uQJZWG14I4gfI": {
+  "cost_usd": 0.173344,
+  "provider": "Anthropic"
+ },
+ "gen-1796960706-7b98urHojQpH1ZaMj5Al": {
+  "cost_usd": 0.12176,
+  "provider": "Anthropic"
+ },
+ "gen-1796960750-uFk67rPdxKyYlQeaI95H": {
+  "cost_usd": 0.090744,
+  "provider": "Anthropic"
+ },
+ "gen-1796960757-RGSTMIL5XoXzBY89ptV7": {
+  "cost_usd": 0.151848,
+  "provider": "Anthropic"
+ },
+ "gen-1796960787-QcvROZ7acOtcOTUlvhl9": {
+  "cost_usd": 0.086424,
+  "provider": "Anthropic"
+ },
+ "gen-1796960792-qcU1PNOmL88Zkddod6Zq": {
+  "cost_usd": 0.111864,
+  "provider": "Anthropic"
+ },
+ "gen-1796960799-FolL6BvV8AItmYiBDCQM": {
+  "cost_usd": 0.161592,
+  "provider": "Anthropic"
+ },
+ "gen-1796960828-P4f9ZYE3bzD0wIfCqMdc": {
+  "cost_usd": 0.0814,
+  "provider": "Anthropic"
+ },
+ "gen-1796960860-nA0xoMYFVxXzRSqeZqF9": {
+  "cost_usd": 0.134264,
+  "provider": "Anthropic"
+ },
+ "gen-1796960910-6PNEuPGtyFpHUVSZObwz": {
+  "cost_usd": 0.088608,
+  "provider": "Anthropic"
+ },
+ "gen-1796960914-n2iY4JUVg3Sxw1H4Tfhg": {
+  "cost_usd": 0.126024,
+  "provider": "Anthropic"
+ },
+ "gen-1796960935-nhAUA9ecIAj3bxNXTwpQ": {
+  "cost_usd": 0.03816,
+  "provider": "Anthropic"
+ },
+ "gen-1796960960-T53ysGLhEoYdbr2QKGQf": {
+  "cost_usd": 0.099184,
+  "provider": "Anthropic"
+ },
+ "gen-1796960972-WuyOfeBKgUMWiEea9dCr": {
+  "cost_usd": 0.138552,
+  "provider": "Anthropic"
+ },
+ "gen-1796960995-qCQsbJvYzg9K06WJvhWk": {
+  "cost_usd": 0.033064,
+  "provider": "Anthropic"
+ },
+ "gen-1796961029-Q7cybSCggKkAFJNoIUPI": {
+  "cost_usd": 0.093808,
+  "provider": "Anthropic"
+ },
+ "gen-1796961036-w9smELN9JK6VAMPlPOu3": {
+  "cost_usd": 0.12228,
+  "provider": "Anthropic"
+ },
+ "gen-1796961042-TAD5IQUo4HRLzmPkjqYO": {
+  "cost_usd": 0.127248,
+  "provider": "Anthropic"
+ },
+ "gen-1796961048-yTsY8U5h02LuZqKq4KWT": {
+  "cost_usd": 0.154392,
+  "provider": "Anthropic"
+ },
+ "gen-1796961054-xlMh2wfbadiDE69u1lC4": {
+  "cost_usd": 0.18972,
+  "provider": "Anthropic"
+ },
+ "gen-1796961061-XxVr3oSpRPrEqaz6LyNb": {
+  "cost_usd": 0.230152,
+  "provider": "Anthropic"
+ },
+ "gen-1796961087-SEgG4Nu3qpxZcCoLpDzG": {
+  "cost_usd": 0.032208,
+  "provider": "Anthropic"
+ },
+ "gen-1796961110-TlCZbdY8SIv5kGTzNhCM": {
+  "cost_usd": 0.094712,
+  "provider": "Anthropic"
+ },
+ "gen-1796961120-Kh2lWrjKlqzdAQ0XPkCf": {
+  "cost_usd": 0.113656,
+  "provider": "Anthropic"
+ },
+ "gen-1796961128-V8YtjXblBFbIPQYmCESD": {
+  "cost_usd": 0.139864,
+  "provider": "Anthropic"
+ },
+ "gen-1796961137-cpqINeumNnA0KcoyW2B7": {
+  "cost_usd": 0.184976,
+  "provider": "Anthropic"
+ },
+ "gen-1796961161-Xh4gbbRKXmwd97lmeFWM": {
+  "cost_usd": 0.093256,
+  "provider": "Anthropic"
+ },
+ "gen-1796961169-OhHFL057OAPm5hTbIQd7": {
+  "cost_usd": 0.109712,
+  "provider": "Anthropic"
+ },
+ "gen-1796961175-mHS4sO2sRZuD5uULZY9B": {
+  "cost_usd": 0.166336,
+  "provider": "Anthropic"
+ },
+ "gen-1796961197-HbvnOlZbNuE2CvklNNfD": {
+  "cost_usd": 0.039992,
+  "provider": "Anthropic"
+ },
+ "gen-1796961221-tmPJuigcDboyDvkMWe2C": {
+  "cost_usd": 0.050232,
+  "provider": "Anthropic"
+ },
+ "gen-1796961248-X402raJG1m38AbMVUQp8": {
+  "cost_usd": 0.103416,
+  "provider": "Anthropic"
+ },
+ "gen-1796961266-dhorug8RBGmydhMCfFPk": {
+  "cost_usd": 0.14736,
+  "provider": "Anthropic"
+ },
+ "gen-1796961272-oSc3YwB0pX9YGocburAX": {
+  "cost_usd": 0.179384,
+  "provider": "Anthropic"
+ },
+ "gen-1796961305-lJ8hXH2JxkmeOmj8onME": {
+  "cost_usd": 0.091784,
+  "provider": "Anthropic"
+ },
+ "gen-1796961314-6wezAFnWnCRrUCspytT8": {
+  "cost_usd": 0.157784,
+  "provider": "Anthropic"
+ },
+ "gen-1796961353-u9o784ES6GOHfkeF1q2a": {
+  "cost_usd": 0.09208,
+  "provider": "Anthropic"
+ },
+ "gen-1796961399-uThELNO4nHMTTuQ0DS0H": {
+  "cost_usd": 0.05924,
+  "provider": "Anthropic"
+ },
+ "gen-1796961428-IKfXuigRQBBNTyyiW2gV": {
+  "cost_usd": 0.090904,
+  "provider": "Anthropic"
+ },
+ "gen-1796961435-JioeVxYxprIUWIfovwwl": {
+  "cost_usd": 0.151176,
+  "provider": "Anthropic"
+ },
+ "gen-1796961492-H6JDn9aaaGBDiOiRaBj8": {
+  "cost_usd": 0.194304,
+  "provider": "Anthropic"
+ },
+ "gen-1796961559-JCfTd2jP7LzepG6hVFPY": {
+  "cost_usd": 0.084168,
+  "provider": "Anthropic"
+ },
+ "gen-1796961562-NlzCh95GudOrfijBB7ES": {
+  "cost_usd": 0.120336,
+  "provider": "Anthropic"
+ },
+ "gen-1796961584-3O9guVmgzcrn91c4bAFQ": {
+  "cost_usd": 0.100464,
+  "provider": "Anthropic"
+ },
+ "gen-1796961597-p6xHjNjEkIF3fDIBjyms": {
+  "cost_usd": 0.149072,
+  "provider": "Anthropic"
+ },
+ "gen-1796961622-yg468PpbQH5exgrjMtxV": {
+  "cost_usd": 0.03852,
+  "provider": "Anthropic"
+ },
+ "gen-1796961675-68OzCWw731guDv6rkYWX": {
+  "cost_usd": 0.033424,
+  "provider": "Anthropic"
+ },
+ "gen-1796961729-Kyr3adsrX8RL62dGCPZo": {
+  "cost_usd": 0.092528,
+  "provider": "Anthropic"
+ },
+ "gen-1796961735-zcuj1MCG9FcXvZhA60Rf": {
+  "cost_usd": 0.119768,
+  "provider": "Anthropic"
+ },
+ "gen-1796961740-CcgvdXgzUrWpI05N82Rl": {
+  "cost_usd": 0.13352,
+  "provider": "Anthropic"
+ },
+ "gen-1796961748-0zwHX42PQjMdQHmC7s6I": {
+  "cost_usd": 0.158728,
+  "provider": "Anthropic"
+ },
+ "gen-1796961756-cmLTSFaMNZ5whIAE3coe": {
+  "cost_usd": 0.192664,
+  "provider": "Anthropic"
+ },
+ "gen-1796961762-d2kXoUzZQrN3BQX5CgPI": {
+  "cost_usd": 0.191448,
+  "provider": "Anthropic"
+ },
+ "gen-1796961766-Z4Cu3X7clC96dGrSdNwH": {
+  "cost_usd": 0.3004,
+  "provider": "Anthropic"
+ },
+ "gen-1796961773-ewCsfszhPF3irQXRJsvr": {
+  "cost_usd": 0.34664,
+  "provider": "Anthropic"
+ },
+ "gen-1796961802-Gp4hPBvUsHrMCWS8FCl0": {
+  "cost_usd": 0.039368,
+  "provider": "Anthropic"
+ },
+ "gen-1796961856-bRDsFq1TRLUQnVo4Fc1v": {
+  "cost_usd": 0.090712,
+  "provider": "Anthropic"
+ },
+ "gen-1796961860-x58mQ3Cn6yoiypURBRhs": {
+  "cost_usd": 0.097912,
+  "provider": "Anthropic"
+ },
+ "gen-1796961869-J0k9lWAFaTwgFc3TbZUV": {
+  "cost_usd": 0.116432,
+  "provider": "Anthropic"
+ },
+ "gen-1796961877-c4qwDs0wgkJR8lZH8UvO": {
+  "cost_usd": 0.15036,
+  "provider": "Anthropic"
+ },
+ "gen-1796961949-xLNDTgICROdX6IkZaZ1Z": {
+  "cost_usd": 0.089496,
+  "provider": "Anthropic"
+ },
+ "gen-1796961957-73QXXkGxdq9WFeeLdeDy": {
+  "cost_usd": 0.113344,
+  "provider": "Anthropic"
+ },
+ "gen-1796961962-s1IMGh1d3foPC9f1kmL6": {
+  "cost_usd": 0.171728,
+  "provider": "Anthropic"
+ },
+ "gen-1796962017-TqjKWoYqJjFQpBdp24PG": {
+  "cost_usd": 0.033712,
+  "provider": "Anthropic"
+ },
+ "gen-1796962070-N3qVmN6LmvoxZhJAyxKm": {
+  "cost_usd": 0.050112,
+  "provider": "Anthropic"
+ },
+ "gen-1796962127-819lRbQ4yHUis9R6gHyz": {
+  "cost_usd": 0.103576,
+  "provider": "Anthropic"
+ },
+ "gen-1796962144-RQ2NmiWWH2Rv1qXlIAKG": {
+  "cost_usd": 0.14708,
+  "provider": "Anthropic"
+ },
+ "gen-1796962149-OudmKEKwoOroDyqfY5gg": {
+  "cost_usd": 0.178984,
+  "provider": "Anthropic"
+ },
+ "gen-1796962241-zLwQ1VY4wqq7nQACJxGk": {
+  "cost_usd": 0.089784,
+  "provider": "Anthropic"
+ },
+ "gen-1796962247-xxI7D6hJrpopHtZPHfmE": {
+  "cost_usd": 0.160224,
+  "provider": "Anthropic"
+ },
+ "gen-1796962346-A8deYSclDTkO8f3bXcGj": {
+  "cost_usd": 0.08616,
+  "provider": "Anthropic"
+ },
+ "gen-1796962412-g77iqS4ITjcsuARUE7LL": {
+  "cost_usd": 0.086104,
+  "provider": "Anthropic"
+ },
+ "gen-1796962417-0Pm4uk9ZQVqYZ5dgO3QB": {
+  "cost_usd": 0.104544,
+  "provider": "Anthropic"
+ },
+ "gen-1796962422-3htJmSOtLDXaXQKAumzz": {
+  "cost_usd": 0.151072,
+  "provider": "Anthropic"
+ },
+ "gen-1796962449-Ro6GELVdfVwHVEci9J28": {
+  "cost_usd": 0.0754,
+  "provider": "Anthropic"
+ },
+ "gen-1796962490-uN8Hb1L3O31odNdXbbnE": {
+  "cost_usd": 0.145024,
+  "provider": "Anthropic"
+ },
+ "gen-1796962543-hp039DGYKMurZiY3O7tB": {
+  "cost_usd": 0.088608,
+  "provider": "Anthropic"
+ },
+ "gen-1796962546-GLZtVsl73UyzyiwDAYlJ": {
+  "cost_usd": 0.127064,
+  "provider": "Anthropic"
+ },
+ "gen-1796962566-9jEcmIono3ayd8u318CO": {
+  "cost_usd": 0.04012,
+  "provider": "Anthropic"
+ },
+ "gen-1796962622-bXrfIAhWLubz44rp9aSw": {
+  "cost_usd": 0.098584,
+  "provider": "Anthropic"
+ },
+ "gen-1796962632-G30Fxzyc0AGtH8BL8Lwj": {
+  "cost_usd": 0.108192,
+  "provider": "Anthropic"
+ },
+ "gen-1796962639-HANyLi3MkrA4HjkOPY1J": {
+  "cost_usd": 0.144664,
+  "provider": "Anthropic"
+ },
+ "gen-1796962730-TxXuQRCcPBKTGwleYEio": {
+  "cost_usd": 0.035944,
+  "provider": "Anthropic"
+ },
+ "gen-1796962784-ZY0vu0P2I5aOMeczInOw": {
+  "cost_usd": 0.094608,
+  "provider": "Anthropic"
+ },
+ "gen-1796962790-ywnwYpGVqTWjOBbz3mSU": {
+  "cost_usd": 0.120776,
+  "provider": "Anthropic"
+ },
+ "gen-1796962795-6xc3b76cpaOC5cdBcBKU": {
+  "cost_usd": 0.130672,
+  "provider": "Anthropic"
+ },
+ "gen-1796962802-lsMOjXKzyjenqUEo91Rh": {
+  "cost_usd": 0.179432,
+  "provider": "Anthropic"
+ },
+ "gen-1796962807-zOigvz7irbWjBUpOUx02": {
+  "cost_usd": 0.184296,
+  "provider": "Anthropic"
+ },
+ "gen-1796962812-6xf8604dOhQT42sKg3q3": {
+  "cost_usd": 0.209976,
+  "provider": "Anthropic"
+ },
+ "gen-1796963003-RBO9vHSoRdH3QwE0zNxV": {
+  "cost_usd": 0.102752,
+  "provider": "Anthropic"
+ },
+ "gen-1796963017-AldGnqD73n6pNmAy3Bhj": {
+  "cost_usd": 0.12816,
+  "provider": "Anthropic"
+ },
+ "gen-1796963024-yAR8ILg47lsON4jq3aJL": {
+  "cost_usd": 0.193464,
+  "provider": "Anthropic"
+ },
+ "gen-1796963114-TSyaufJPBLdlTU9TWHGc": {
+  "cost_usd": 0.033928,
+  "provider": "Anthropic"
+ },
+ "gen-1796963167-PAIZvdi4xU8Oy5rQgSaD": {
+  "cost_usd": 0.035032,
+  "provider": "Anthropic"
+ },
+ "gen-1796963190-6N8L1n50mZoKncyAtzBT": {
+  "cost_usd": 0.089696,
+  "provider": "Anthropic"
+ },
+ "gen-1796963200-Eh4KuRPi12Zx25gg2Du3": {
+  "cost_usd": 0.1166,
+  "provider": "Anthropic"
+ },
+ "gen-1796963206-Rq17Z80cW2GWCiM6luFi": {
+  "cost_usd": 0.169024,
+  "provider": "Anthropic"
+ },
+ "gen-1796963231-wBbvKiFOdUotOTMXE1hi": {
+  "cost_usd": 0.103296,
+  "provider": "Anthropic"
+ },
+ "gen-1796963249-PafKdwobMWTvm9N3x33E": {
+  "cost_usd": 0.14752,
+  "provider": "Anthropic"
+ },
+ "gen-1796963255-jZJZslbhCG1lbaqu2dMa": {
+  "cost_usd": 0.172184,
+  "provider": "Anthropic"
+ },
+ "gen-1796963276-BdJiehT9jijwlJhiAx9R": {
+  "cost_usd": 0.044632,
+  "provider": "Anthropic"
+ },
+ "gen-1796963300-whFIqBRhstGi3oxxaRrN": {
+  "cost_usd": 0.08664,
+  "provider": "Anthropic"
+ },
+ "gen-1796963337-ZcHvPtREquc3wZfsnN8S": {
+  "cost_usd": 0.089784,
+  "provider": "Anthropic"
+ },
+ "gen-1796963344-EeqZP7QFckenAllPdjoI": {
+  "cost_usd": 0.181024,
+  "provider": "Anthropic"
+ },
+ "gen-1796963377-odOU5gxRRf5tTczxr2Su": {
+  "cost_usd": 0.05824,
+  "provider": "Anthropic"
+ },
+ "gen-1796963406-XfRjo4xHaxKOyM7RJK2o": {
+  "cost_usd": 0.092544,
+  "provider": "Anthropic"
+ },
+ "gen-1796963413-qEjw4NVNR6ygrL7VQYtp": {
+  "cost_usd": 0.104544,
+  "provider": "Anthropic"
+ },
+ "gen-1796963418-qOMfnt3CQF6p0ziPvfBO": {
+  "cost_usd": 0.146072,
+  "provider": "Anthropic"
+ },
+ "gen-1796963445-LLP9Rd22igTttpEMDDcL": {
+  "cost_usd": 0.084168,
+  "provider": "Anthropic"
+ },
+ "gen-1796963447-cdnUo0NwLYr73eL92ONt": {
+  "cost_usd": 0.122416,
+  "provider": "Anthropic"
+ },
+ "gen-1796963468-y09gyNneCVoRXT6BT54m": {
+  "cost_usd": 0.112704,
+  "provider": "Anthropic"
+ },
+ "gen-1796963522-hR7sf2zdPtbYGmHJWc2a": {
+  "cost_usd": 0.100904,
+  "provider": "Anthropic"
+ },
+ "gen-1796963533-wsPzEVqsdiS6xRWTQdpu": {
+  "cost_usd": 0.139624,
+  "provider": "Anthropic"
+ },
+ "gen-1796963557-GbNdoDw8m7USCN7MZwSC": {
+  "cost_usd": 0.0422,
+  "provider": "Anthropic"
+ },
+ "gen-1796963582-3W06LxgZ2bD9jEs22U9x": {
+  "cost_usd": 0.094568,
+  "provider": "Anthropic"
+ },
+ "gen-1796963589-7NHY36WFP3Mtm2oSxI6F": {
+  "cost_usd": 0.124616,
+  "provider": "Anthropic"
+ },
+ "gen-1796963597-ePdntpKEYjK30SBLUyX4": {
+  "cost_usd": 0.146312,
+  "provider": "Anthropic"
+ },
+ "gen-1796963603-kbfArbQzTZiHuUatE3qu": {
+  "cost_usd": 0.181856,
+  "provider": "Anthropic"
+ },
+ "gen-1796963608-UKdom9PWWMFib9NRKwT5": {
+  "cost_usd": 0.263648,
+  "provider": "Anthropic"
+ },
+ "gen-1796963632-RHoYR8xhO1xtOxVEIQst": {
+  "cost_usd": 0.030744,
+  "provider": "Anthropic"
+ },
+ "gen-1796963655-lyTCJnQj44IOG2RsPJyA": {
+  "cost_usd": 0.096112,
+  "provider": "Anthropic"
+ },
+ "gen-1796963665-wMasHoy1qEcirRzcOJhA": {
+  "cost_usd": 0.109064,
+  "provider": "Anthropic"
+ },
+ "gen-1796963672-JlAbFyUBaYyvmGgvxQPj": {
+  "cost_usd": 0.12088,
+  "provider": "Anthropic"
+ },
+ "gen-1796963680-6azoJZ885FH9ruPtzN16": {
+  "cost_usd": 0.147912,
+  "provider": "Anthropic"
+ },
+ "gen-1796963688-XlhHdKEmcNBTp9tgCsaS": {
+  "cost_usd": 0.17212,
+  "provider": "Anthropic"
+ },
+ "gen-1796963712-Vxv3lEzEFsnf70Qqo9op": {
+  "cost_usd": 0.031888,
+  "provider": "Anthropic"
+ },
+ "gen-1796963733-ICNKdMGk65JMAJ2isCQL": {
+  "cost_usd": 0.089736,
+  "provider": "Anthropic"
+ },
+ "gen-1796963741-pBf3r10vXcXM79me7gmm": {
+  "cost_usd": 0.11488,
+  "provider": "Anthropic"
+ },
+ "gen-1796963747-y3eyEsjRNeU1giodGTXH": {
+  "cost_usd": 0.172584,
+  "provider": "Anthropic"
+ },
+ "gen-1796963781-WqI23hNwHUy65zOJta7B": {
+  "cost_usd": 0.045592,
+  "provider": "Anthropic"
+ },
+ "gen-1796963808-alVZNCFvStdkHqf2Hnvo": {
+  "cost_usd": 0.104536,
+  "provider": "Anthropic"
+ },
+ "gen-1796963825-61lR9sxbhBGkr8wAUJtr": {
+  "cost_usd": 0.14764,
+  "provider": "Anthropic"
+ },
+ "gen-1796963833-LAkdJ7jmB79sJzrSwhot": {
+  "cost_usd": 0.190488,
+  "provider": "Anthropic"
+ },
+ "gen-1796963853-bcHphlT53ylRbXalNGPS": {
+  "cost_usd": 0.053952,
+  "provider": "Anthropic"
+ },
+ "gen-1796963890-8au3VHYwGRVioHqWCdua": {
+  "cost_usd": 0.07352,
+  "provider": "Anthropic"
+ },
+ "gen-1796963933-kv1kleZlYt8KfQ87GNzE": {
+  "cost_usd": 0.089784,
+  "provider": "Anthropic"
+ },
+ "gen-1796963939-v8ko6Eph17juwLQjUS5S": {
+  "cost_usd": 0.148784,
+  "provider": "Anthropic"
+ },
+ "gen-1796963979-EQ5zhMNrPKyIcuz3wyUn": {
+  "cost_usd": 0.05848,
+  "provider": "Anthropic"
+ },
+ "gen-1796964019-KjQy7DAzS4OIit7QDSsl": {
+  "cost_usd": 0.086224,
+  "provider": "Anthropic"
+ },
+ "gen-1796964024-cwEo03A6DtmhBdBodzAL": {
+  "cost_usd": 0.104544,
+  "provider": "Anthropic"
+ },
+ "gen-1796964029-7R8mDd6d746G3QeOjb3x": {
+  "cost_usd": 0.147152,
+  "provider": "Anthropic"
+ },
+ "gen-1796964085-B1Dvs7nTS44HO5Aink9j": {
+  "cost_usd": 0.141304,
+  "provider": "Anthropic"
+ },
+ "gen-1796964167-WtfoorWrqsIiMZBz9T8z": {
+  "cost_usd": 0.084168,
+  "provider": "Anthropic"
+ },
+ "gen-1796964169-RB2mOzjn2ZZWeTDyq9VL": {
+  "cost_usd": 0.120456,
+  "provider": "Anthropic"
+ },
+ "gen-1796964256-abpflJpSynoZy0v4yy8I": {
+  "cost_usd": 0.0402,
+  "provider": "Anthropic"
+ },
+ "gen-1796964312-vxj3kgaRgVszMa4yNjwa": {
+  "cost_usd": 0.096824,
+  "provider": "Anthropic"
+ },
+ "gen-1796964324-OHRIdI8uKnGLppaYQy8K": {
+  "cost_usd": 0.110896,
+  "provider": "Anthropic"
+ },
+ "gen-1796964331-zpg8xQH9cLs9reTPAgzm": {
+  "cost_usd": 0.146296,
+  "provider": "Anthropic"
+ }
+}
